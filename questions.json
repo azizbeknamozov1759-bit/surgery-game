@@ -1,0 +1,4181 @@
+[
+  {
+    "id": 1,
+    "question": "Suyak singanda transport immoblizatsiya qanday qilinadi",
+    "options": [
+      "Suyak qayta o’z o’rniga joylashtiriladi",
+      "Shina yordamida immoblizatsiya qilinadi’",
+      "Suyak ichiga temir kirgizib joyiga qo’yiladi",
+      "Bemor shifoxonaga yuboriladi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 2,
+    "question": "Chiqqan suyaklarni joyiga solish, suyak siniqlarini joyiga qaytarish deb- aytiladi:",
+    "options": [
+      "Ankiloz",
+      "Trepanatsiya",
+      "Krepitatsiya",
+      "Repozitsiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 3,
+    "question": "Vaqtinchalik qon to’xtatish usullariga kirmaydi:",
+    "options": [
+      "Qon tomirni bog’lash",
+      "Jgut quyish",
+      "Bosib truvchi bog’lam quyish",
+      "Jarohatni tamponada qilish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 4,
+    "question": "Reinfeksiya nima",
+    "options": [
+      "Jarohatni birlamchi ifloslanishi",
+      "Birlamchi infeksiyaning tugashi jarayonida takroriy yuqishi",
+      "Tugallangan infeksion jarayon sharoitlarida takroriy yuqishi, tez va og’ir kechishi",
+      "Ter va shilliq qavatlarning shikastlanishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 5,
+    "question": "Birlamchi infeksiya nima",
+    "options": [
+      "Jarohatni birlamchi ifloslanishi",
+      "Birlamchi infeksiyaning tugashi jarayonida takroriy yuqishi",
+      "Tugallangan infeksionjarayonsharoitlaridatakroriy yuqishi, tez va og’ir kechishi",
+      "Ter va shilliq qavatlarning shikastlanishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 6,
+    "question": "Superinfeksiya nima",
+    "options": [
+      "Jarohatni birlamchi ifloslanishi",
+      "Birlamchi infeksiyaning tugashi jarayonida takroriy yuqishi",
+      "Tugallangan infeksion jarayon sharoitlarida takroriy yuqishi, tez va og’ir kechishi",
+      "Ter va shilliq qavatlarning shikastlanishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 7,
+    "question": "Operatsion blokning operatsiyadan oldingi xonasidan hamshira nima maqsadda  foydalanadi",
+    "options": [
+      "Bemorni operatsiyaga tayyorlash uchun foydalaniladi",
+      "Sterillash  uchun foydalaniladi",
+      "Xirurgik asboblarni saqlash uchun foydalaniladi",
+      "Operatsiyaga tayyorlanish  uchun foydalaniladi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 8,
+    "question": "Respublika bosh davlat sanitariya tomonidan “Shifoxona ichi infeksiyalarini oldini olish” bo’yicha yuriqnoma qachon tasdiqlandi",
+    "options": [
+      "2010 yil 5 yanvar",
+      "2015 yil 1 yanvar",
+      "2017 yil 10 yanvar",
+      "2012 yil 5 iyul."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 9,
+    "question": "Qonning qaysi elementida rezus -faktor bo’ladi",
+    "options": [
+      "Eritrotsidda",
+      "Leykotsitlar",
+      "Trombotsitlar",
+      "Plazmada."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "question": "Qon tarkibining qaysi elementida agglyutinogen bo’ladi",
+    "options": [
+      "Qon zardobida",
+      "Eritrotsitlarda",
+      "Leykotsitlarda",
+      "Trombotsitlarda."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 11,
+    "question": "Qanday qonni quyish uchun ishlatish mumkin emas",
+    "options": [
+      "Donor qonini",
+      "Tashqi qon oqishdagi qonni",
+      "Ichki qon oqishdagi qonni",
+      "Kindik yo’ldosh qonini."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 12,
+    "question": "Glyukoza sitrat eritmasida konservalangan qonni necha kun mobaynida saqlash mumkin",
+    "options": [
+      "16-25 kun",
+      "26-30 kun",
+      "30-45 kun",
+      "45-60 kun."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 13,
+    "question": "Qon oqishini to’xtatish uchun qanday sohalarga jgut qo’yib bo’lmaydi",
+    "options": [
+      "Boldirning o’rta qismiga",
+      "Bilakning o’rta qismiga",
+      "Bo’yinga",
+      "Yelkaning o’rta qismiga."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 14,
+    "question": "Bemorning oshqozon yarasidan qon oqishi hisobiga ahvoli og’ir, quyidagilardan qaysi birlarini qo’llash mumkin emas",
+    "options": [
+      "Oshqozonni yuvish",
+      "Vikasolni muskul orasiga yuborish",
+      "Qoringa muzli halta qo’yish",
+      "Aminokapron kislotani vena ichiga yuborish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "question": "Ko’p qon yo’qotishda qon o’rnini qoplash uchun nima quyishdan boshlash kerak",
+    "options": [
+      "Eritrositar massa",
+      "Qon quyish",
+      "Plazma",
+      "Poliglyukin."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 16,
+    "question": "Har bir qon quyishdan oldin quyidagilardan qaysi biri bajarilmaydi",
+    "options": [
+      "Teri osti allergik sinamasi",
+      "Donor qoni gruppasini aniqlash",
+      "Retsipiyent qoni gruppasini aniqlash",
+      "Biologik mosligini aniqlash."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 17,
+    "question": "Yotoq yara qanday sharoitda paydo bo’lmaydi",
+    "options": [
+      "Bemor qimirlamay yotganda",
+      "Gipsli bog’lam ezganda",
+      "Rezina chambar bo’lganda",
+      "Trofik yara o’zgarishlari bo’lganda."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 18,
+    "question": "Paronixiya qayerda hosil bo’ladi",
+    "options": [
+      "Yuz sohasida",
+      "Barmoqda",
+      "Burunda",
+      "Qo’ltiq sohasida."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 19,
+    "question": "Gidrodenit deb nimaga aytiladi",
+    "options": [
+      "Yog’ bezlarining yallig’lanishi",
+      "Ter bezlarining yallig’lanishi",
+      "Limfa tomirlarini yallig’lanishi",
+      "Limfa tugunlarining yallig’lanishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "question": "Saramasli yallig’lanish deb nimaga aytiladi",
+    "options": [
+      "Teri va shiliq pardalarining o’tkir yallig’lanishi",
+      "Vena tomirlarining o’tkir yallig’lanishi",
+      "Arteriya tomirlarining o’tkir yallig’lanishi",
+      "Limfa tomirlarining o’tkir yallig’lanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 21,
+    "question": "“Avtoklavlash” deganda nimani tushuniladi",
+    "options": [
+      "Quruq issiqlik bilan sterillash",
+      "Bosim ostida bug’ bilan sterillash",
+      "Kuydirish, qaynatish orqali sterillash",
+      "Kimyoviy moddalar bilan sterillash."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 22,
+    "question": "Tishlangan jarohatga qanday shoshilinch yordam ko’rsatiladi",
+    "options": [
+      "20% li xujalik sovunli eritma bilan jarohat yuviladi",
+      "Antibiotik yuboriladi, birlamchi xirurgik ishlov berish",
+      "0,5% li furatsillin eritmasi bilan jarohat yuviladi",
+      "0.6% li xlorgeksedin eritmasi bilan jarohat yuviladi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 23,
+    "question": "Qaysi a’zodan ko’pikli qon ketadi",
+    "options": [
+      "Qizil o’ngachdan qon ketganda",
+      "Burundan qon ketganda",
+      "Medadan qon ketganda",
+      "O’pkadan qon ketganda."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 24,
+    "question": "Qaysi shikastlardan keyin ko’pincha shok boshlanadi",
+    "options": [
+      "Qovurg’alar singanda",
+      "Burun suyagi singanda",
+      "Chanoq suyagi maydalanib ketganda",
+      "Tananing ko’p joyi lat yeganda."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 25,
+    "question": "Travmatik shokni oldini olish uchun bemorga qaysi dori-darmon qilinadi",
+    "options": [
+      "Morfin teri ostiga yuborish",
+      "Antibiotiklar yuborish",
+      "Siydik haydovchi dorilar yuborish",
+      "Yurak ishini yaxshilovchi dorilarni venaga yuborish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 26,
+    "question": "Travmatik shokni oldini olish uchun qaysi usul qo’llaniladi",
+    "options": [
+      "Og’riqni qoldiruvchi usul",
+      "Degidratatsiya usuli",
+      "Organizmni umumiy quvvatini oshirish",
+      "Oksigenoterapiya usuli."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 27,
+    "question": "Son suyagi singanda asosan qaysi shina qo’yiladi",
+    "options": [
+      "Kramer shinasi",
+      "Pnevmatik shina",
+      "Diterixs shinasi",
+      "Sito  shinasi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 28,
+    "question": "Jarohatning bitish bosqichlarini ko’rsating.",
+    "options": [
+      "Gidratatsiya, epitilizatsiya, chandiqlanish",
+      "Epitilizatsiya, gidratatsiya, sanatsiya",
+      "Gidratatsiya, degidratatsiya, epitilizatsiya",
+      "Degidratatsiya, epitilizatsiya, maligniztsiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 29,
+    "question": "Kuyish maydonini o’lchashning eng oddiy usulini ko’rsating.",
+    "options": [
+      "Postnikov usuli",
+      "Bloxin usuli",
+      "Janelidze usuli",
+      "“Kaftlash” usuli."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 30,
+    "question": "Elektrdan shikastlanishda nima qilish man etiladi",
+    "options": [
+      "Yurakni bevosita massaj qilish",
+      "Sun’iy nafas berish",
+      "Yurak va nafas dorilarini yuborish",
+      "Shikastlangan bemorni yerga ko’mib qo’yish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 31,
+    "question": "Ko’p uchraydigan yopiq ko’krak qafasi shikastida kuzatiladi",
+    "options": [
+      "Ko’krak qafasi lat yeyishi",
+      "Qovurg’a sinishi",
+      "Ko’krak qafasi a’zolari lat yeyishi",
+      "Ko’ks oralig’i lat yeyishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 32,
+    "question": "Bosh miya jarohatidan so’ng quloqdan likvor, qon oqishi qaysi jarohat simptomini bildiradi",
+    "options": [
+      "Son suyak asosini sinishi",
+      "Subaraxnoidal qon ketishi",
+      "Bosh miya chayqalishi",
+      "Bosh miya asosini sinishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 33,
+    "question": "Gemotoraks bu",
+    "options": [
+      "Plevra bo’shlig’iga qon to’planishi",
+      "Ko’krak qafasiga qon to’planishi",
+      "Kosto-diafragmal sinusga qon to’planishi",
+      "O’pkaga bo’shlig’iga qon to’planishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 34,
+    "question": "Pnevmotoraks bu",
+    "options": [
+      "Plevra bo’shlig’ida havo bo’lishi",
+      "Ko’ks oralig’ida havo bo’lishi",
+      "Perikard bo’shlig’ida havo bo’lishi",
+      "Alveolada havo bo’lishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 35,
+    "question": "Gemotoraksni davolashda qanday punksiya qo’llaniladi",
+    "options": [
+      "Plevra bo’shlig’i",
+      "O’pka sohasiga",
+      "Ko’ks oralig’i",
+      "Perikard bo’shlig’iga."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 36,
+    "question": "Klapanli pnevmotoraksda qanday yetishmo’vchilik kuzatiladi",
+    "options": [
+      "Nafas",
+      "Jigar",
+      "Buyrak",
+      "Yurak ."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 37,
+    "question": "Bosh miya chayqalishida birdan bir asosiy simptom bu",
+    "options": [
+      "Retrograd amneziya",
+      "Bosh og’rig’i",
+      "Bosh aylanishi",
+      "Anizokoriya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 38,
+    "question": "Parenximatoz a’zolar jarohatida davolash",
+    "options": [
+      "Jarrohlik davolash",
+      "Dori darmon",
+      "Qon quyish",
+      "Gemostatik davo."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 39,
+    "question": "Bo`g`imlar chiqishiga xarakterli bo`lmagan simptomni ko`rsating.",
+    "options": [
+      "Krepitatsiya",
+      "Og`riq",
+      "Deformatsiya",
+      "Majburiy holat."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 40,
+    "question": "Suyaklar sinishi simptomini ko`rsating:",
+    "options": [
+      "Krepitatsiya, deformatsiya, patalogik harakatchanlik",
+      "Oyoq- qo`llarning kattalashib uzayishi",
+      "Qon ketish, mahalliy temperatura",
+      "Shishish, og’riq, isitma, deformatsiya, qizarish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 41,
+    "question": "Uzun g`ovak suyaklar singanda voqea joyida birinchi yordam ko`rsatish.",
+    "options": [
+      "Oyoq qo`llarning transportli shina yordamida immobilizatsiyasi",
+      "Beller shinasini qo`llash , qon to’xtatish, o’g’riqsizlantirish",
+      "Suyak uchlarini repozitsiya qilis anesteziya qilish h,",
+      "Peridural anesteziya qilish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 42,
+    "question": "Suyak sinishiga xos belgi:",
+    "options": [
+      "Deformatsiya, krepitatsiya",
+      "Aktiv harakat, naaktiv harakat",
+      "Og`riq, shish, yallig’lanish",
+      "Shish, isitma hushdan ketish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 43,
+    "question": "Sababiga ko`ra sinishlar farqlanadi:",
+    "options": [
+      "Travmatik",
+      "Siljib ketish bilan",
+      "Siljimasdan",
+      "Vintsimon."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 44,
+    "question": "Xarakteriga ko`ra bo`g`im yuzalarining chiqishi bo`linadi:",
+    "options": [
+      "To`liq, noto`liq",
+      "Noto`liq, bo`g`imdan ichkari",
+      "Izolirlangan, bo`g`imdan tashqari",
+      "Epifizarni siljib ketishi bilan."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 45,
+    "question": "Kelib chiqishiga ko`ra chiqishlar bo`linadi:",
+    "options": [
+      "Ortirilgan , to’g`ma",
+      "To’g`ma, qo`shma",
+      "Qo`shma, izolirlangan",
+      "Kombinirlangan."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 46,
+    "question": "Murakkab sinish quyidagi holatda xarakterlanadi:",
+    "options": [
+      "Bo`g`im sohasida suyakning sinishi va chiqishi",
+      "Sinish va suyak bo`laklarining siljishi",
+      "Sinish va suyak bo`laklarining maydalanishi",
+      "Sinish yumshoq to`qimalarning interpozitsiyasi bilan."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 47,
+    "question": "To`liq chiqishda bo`g`im yuzalari…",
+    "options": [
+      "To`g`ri kelmaydi",
+      "To`g’ri keladi",
+      "Qisman to`g’ri keladi",
+      "Turtiladi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 48,
+    "question": "To’g`ma chiqish ko`proq qaysi bo`g`imda kuzatiladi",
+    "options": [
+      "Son-chanoq",
+      "Yelka",
+      "Tirsak",
+      "Tovon."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 49,
+    "question": "Patoligik chiqishlar quyidagi holatda kuzatiladi:",
+    "options": [
+      "Bo`g`im yuzalari osteomielitida",
+      "Bo`g`im yuzalari yallig`langanda",
+      "Sovuq urishida",
+      "Mexanik travmada."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 50,
+    "question": "Chiqishda birinchi yordam quyidagi holat bilan tugatiladi:",
+    "options": [
+      "Fiksatsiyalovchi bog`lam",
+      "Gipsli bog`lam",
+      "Aseptik bog`lam",
+      "Transport immobilizatsiyasi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 51,
+    "question": "Yelka suyagi singanda qanday immobilizatsiya  qilinadi:",
+    "options": [
+      "Kramer shinasi bilan",
+      "Diterix shinasi bilan",
+      "Tanaga bog’lab qo’yiladi",
+      "Pnevmatik shina bilan ."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 52,
+    "question": "Deytrix transport shinasi ishlatiladi:",
+    "options": [
+      "Bosh va umurtqa shikastlanganda",
+      "Tos suyaglari singanda",
+      "Son suyagi singanda",
+      "Qovurg’alar singanda."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 53,
+    "question": "Bosh shikastlanganda foydalaniladi:",
+    "options": [
+      "Yelanskiy shinasi",
+      "Kramer shinasi",
+      "Narvonli shina",
+      "Yakobson shinasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 54,
+    "question": ".Me'da rakida operatsiya qilib bo'lmasa qanday davo olib boriladi",
+    "options": [
+      "Aralash usulda",
+      "Ximiyaterapiya",
+      "Garmonlar bilan davolash",
+      "Rentgen nurlari bilan davolash."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 55,
+    "question": ".Quyidagi qaysi belgi me'da rakiga mos",
+    "options": [
+      "Ishtahasizlik",
+      "Ovqatdan keyin og'riq bo'lishi",
+      "Jig'ildin qaynashi",
+      "Suyuq ovqat o'tishi qiyinlashadi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 56,
+    "question": ".Epitelial o'smalar nomlari quyidagicha:",
+    "options": [
+      "Papilloma, kistalar, kartsinoma",
+      "Nevrinoma,adenoma,papilloma",
+      "Karsinoma,glioma,fibroma",
+      "Adenoma,sarkoma,mioma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 57,
+    "question": ".Xavfli o'smalar guruhini ko'rsating:",
+    "options": [
+      "Adenoma, mioma, sarkoma",
+      "Sarkoma, nevrinoma, glioma",
+      "Miosarkoma, kartsinoma, osteosarcoma",
+      "Papiloma, adenoma, mikrosarkoma."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 58,
+    "question": ".Nerv to'qimasidan o'sib chiqqan o'smalar nomi:",
+    "options": [
+      "Fibroma,fibrosarkoma",
+      "Glioma, nevrinoma",
+      "Mioma,glioma",
+      "Fibroma,adenoma."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 59,
+    "question": ".Adenoma nima",
+    "options": [
+      "Yog' bezining xavfsiz o'smasi",
+      "Epitelia to'qimaning xavfsiz o'smasi",
+      "Nerv to'qimaning xavfsiz o'smasi",
+      "Muskul to'qimaning xavfsiz o'smasi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 60,
+    "question": ".Me'da raki diagnostikasida o'tkaziladigan asosiy tekshirish usuli:",
+    "options": [
+      "Kolonoskopiya",
+      "Kontrastli rentgenografiya",
+      "Radioizotop diagnostikasi",
+      "Fibrogastroskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 61,
+    "question": ".O'pka rakida o'pkani butunlay olib tashlashning nomi",
+    "options": [
+      "lobektomiya",
+      "Nefroektomiya",
+      "Pulmonektopiya",
+      "Tanzilektomiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 62,
+    "question": ".Sut bezi rakining diagnostikasida o'tkaziladigan asosiy tekshirish usullari:",
+    "options": [
+      "Mammografiya",
+      "Rentgenoskopiya",
+      "Kontrastli rentgenografiya",
+      "Radioizotop usuli."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 63,
+    "question": ".Xavfli o'smalarning rivojlanish bosqichlari nechta",
+    "options": [
+      "1ta",
+      "2ta",
+      "3ta",
+      "4ta."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 64,
+    "question": ".Lipoma nima",
+    "options": [
+      "Epitelial to'qimaning xavfsiz o'smasi",
+      "Yog' bezining xavfsiz o'smasi",
+      "Nerv to'qimasining xavfsiz o'smasi",
+      "Tomirlarning xavfsiz o'smasi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 65,
+    "question": ".Me'da raki kasalligining asosiy klinik simptomi:",
+    "options": [
+      "Yog'li ovqatdan ko'ngil ketishi",
+      "Go'shtli ovqatdan ko'ngil aynishi",
+      "Suyuq ovqat o'tishini qiyinlashishi",
+      "Quyuq ovqat o'tishini qiyinlashishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 66,
+    "question": ".Tomir o'smalari nomini ko'rsating:",
+    "options": [
+      "Fibroma,sarkoma,gemangioma",
+      "Gemangioma,glioma,limfangioma",
+      "Limfangioma,gemangioma,angiosarkoma",
+      "Angiosarkoma,miosarkoma,gemangioma."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 67,
+    "question": ".Muskul o'smalari nomini ko'rsatib bering:",
+    "options": [
+      "Fibroma,mioma",
+      "Mioma,miosarkoma",
+      "Miosarkoma,glioma",
+      "Angioma,"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 68,
+    "question": ".O'sma kasalliklarini davolash usullari qaysilar",
+    "options": [
+      "Xirurgik va antibiotiklar bilan davolash",
+      "Xirurgik va dezintoksikatsion davolash",
+      "Xirurgik va fizioterapevtik davolash",
+      "Xirurgik, kimyoviy va nur bilan davolash."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 69,
+    "question": ".Xavfsiz o'sma belgilari:",
+    "options": [
+      "To'qimalarga o'sib kiradi va metastaz beradi",
+      "To'qimalarga o'sib kiradi va metastaz bermaydi",
+      "To'qimalarga o'sib kirmaydi va metastaz bermayd;i",
+      "To'qimalarga o'sib kirmaydi va metastaz beradi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 70,
+    "question": ".Xavfli o'smalarga xos:",
+    "options": [
+      "Tez o'sadi, metasraz beradi",
+      "Sekin o'sadi, metastaz bermaydi",
+      "Metastaz bermaydi",
+      "Bemor ozib ketmaydi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 71,
+    "question": ".Xavfsiz o'smalarga xos:",
+    "options": [
+      "Metastaz beradi",
+      "Bemor ozib ketadi",
+      "Retsediv bermaydi",
+      "Atrofdagi to'qimalarga o'sib kiradi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 72,
+    "question": ".Suyakdan o'sib chiqqan xavfsiz o'sma",
+    "options": [
+      "Rak",
+      "Sarkoma",
+      "Osteoma",
+      "Suyak qadog'i."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 73,
+    "question": ".Quyidagi o'smalarning qaysi biri xavfli hisoblanadi",
+    "options": [
+      "Milanoma, rak",
+      "Fibroma, adenoma",
+      "Mioma, miosarkoma",
+      "Adenokartsioma."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 74,
+    "question": ".Xavfli o'smalarni davolashda qanday usul samarasiz hisoblanadi",
+    "options": [
+      "Xirurgik usul",
+      "Nur bilan davolash",
+      "Kimyoterapiya",
+      "Antibiotikoterapiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 75,
+    "question": ".Quyidagi belgilardan qaysi biri xavfsiz o’smaga hos",
+    "options": [
+      "Qobiq bilan o’ralgan sekin o’sadigan",
+      "Metastaz beradigan",
+      "Qo’shni a’zolarichiga qarab o’sadigan",
+      "Retsediv beradigan."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 76,
+    "question": ".Quyidagi o’smalardan qaysi biri xavfli o’sma",
+    "options": [
+      "Ateroma",
+      "Mioma",
+      "Lipoma",
+      "Kartsinoma."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 77,
+    "question": ".Quyidagi o’smalardan qaysi biri xavfsiz o’sma",
+    "options": [
+      "Mioma",
+      "Sarkoma",
+      "Rak",
+      "Neyrosarkoma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 78,
+    "question": ".Quyidagi o’smalardan qaysi  biri haqiqiy o’sma",
+    "options": [
+      "Sarkoma",
+      "Bo’qoq",
+      "Gematoma",
+      "Exinokokk."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 79,
+    "question": ".Sarkoma qaysi to’qimadan rivojlanadi",
+    "options": [
+      "Yetilmagan biriktiruvchi to’qimadan",
+      "Tog’aydan,paydan va mushakdan",
+      "Yog’ to’qimadan birirktiruvchi to’qimadan",
+      "Epitelial to’qimadan."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 80,
+    "question": ".Qaysi o’sma muskullardan tashkil topgan",
+    "options": [
+      "Mioma",
+      "Gemangioma",
+      "Limfosarkoma",
+      "Adenoma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 81,
+    "question": ".Quyidagi o’smalardan qaysi biri metastaz beradi",
+    "options": [
+      "Lipoma",
+      "Ateroma",
+      "Angioma",
+      "Sarkoma."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 82,
+    "question": ".Rak qanday to’qimadan kelib chiqadi",
+    "options": [
+      "Biriktiruvchi to’qimadan",
+      "Muskul to’qimadan",
+      "Epiteliy to’qimadan",
+      "Yetilmagan to’qimadan."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 83,
+    "question": ".Adenoma qaysi to’qimadan rivojlanadi",
+    "options": [
+      "Yetilmagan biriktiruvchi to’qimadan",
+      "Tog’ay to’qimadan",
+      "Epiteliy to’qimalaridan",
+      "D. Bez to’qimasidan."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 84,
+    "question": ".O’smalar deganda",
+    "options": [
+      "O’smaning mahalliy o’sishi",
+      "O’smaning limfa yo’llari bo’ylab tarqalishi",
+      "To’qimalarning patologik o’sishi",
+      "O’smaning butun organizm bo’ylab tarqalishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 85,
+    "question": ".Xondroma bu",
+    "options": [
+      "Tog’ay to’qimalardan tuzilgan xavfsiz o’sma",
+      "Suyak to’qimalardan tuzilgan xavfli o’sma",
+      "Biriktiruvchi to’qimalardan rivojlangan xavfli o’sma",
+      "Bosh va orqa miya xavfsiz o’smasi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 86,
+    "question": ".Sut bezining yaxshi sifatli o‘smasini belgilang",
+    "options": [
+      "Fibroadenoma",
+      "Diffuz mastit",
+      "Tugunli mastopatiya",
+      "Adenokartsinoma."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 87,
+    "question": ".Odam xujayrasida genetik ma’lumotni tashuvchi substrat:",
+    "options": [
+      "DNK",
+      "RNK",
+      "ATF",
+      "PSA."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 88,
+    "question": ".Xavfsiz o’smani olib tashlash uchun asosiy ko’rsatkich bo’la olmaydigan belgilar",
+    "options": [
+      "Tez o’sishi",
+      "Kosmetik jihatdan noqulayligi",
+      "Malignizatsiyaga taxmin qilinganda",
+      "A’zoni siqib qo’yish uning ish faoliyatini buzsa."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 89,
+    "question": ". Xavfsiz o’smani olib tashlashning mutloq ko’rsatkichlari qaysilar",
+    "options": [
+      "Sekin o’sishi",
+      "O’sma atrofining yallig’lanishi",
+      "Xavfsiz o’smaning xavfli o’smaga aylanish ehtimoli",
+      "O’smaning og’rishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 90,
+    "question": ".Xavfli o’smalar qaysilar",
+    "options": [
+      "Fibroma, papilloma",
+      "Adenokarsinoma, sarkoma",
+      "Papilloma, xondroma",
+      "Lipoma, adenoma."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 91,
+    "question": ".Xavfli o’smaning qaysi holatida radikal operatsiya qilish mumkin",
+    "options": [
+      "Faqat I va II bosqichda",
+      "I va IV bosqichida",
+      "III va IV bosqichida",
+      "Faqat IV bosqichda."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 92,
+    "question": ".Simptomatik davolash va polliativ operatsiya qaysi bosqichda o’tkaziladi",
+    "options": [
+      "Faqat I bosqichda",
+      "II va III bosqichda",
+      "III ba’zan IV boqichda",
+      "Faqat IV bosqichda."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 93,
+    "question": ".Metastazli o’sma deb qaysi holatlarga aytiladi",
+    "options": [
+      "Xavfliga aylanadigan o’smalar",
+      "O’smaning operatsiyadan keyin qaytalanishi",
+      "O’sma xujayralarining qon va limfa orqali tarqalishi",
+      "O’smaning infiltratsiyadan o’sishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 94,
+    "question": ".Sut bezi saratoniga taxmin qilinayotgan bemorni tekshirish qaysi reja asosida olib borilish kerak",
+    "options": [
+      "Paypaslab, tukkillab ko’rish, siydikni taxlil qilish",
+      "Shikoyatlari va kasallik tarixini yozib borish",
+      "Sitologik tekshirish uchun o’smani punktsion biopsiya qilish",
+      "Qon va siydikni taxlil qilish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 95,
+    "question": ".Shifokor operatsiya qilishdan oldin bemor haqidagi qanday masalalarni qay tartibda xal etgan",
+    "options": [
+      "O’sma xavflimi yoki xavfsizmi",
+      "O’smami yoki mastopatiyami",
+      "Operatsiya uchun ko’rsatma bor- yo’qligi",
+      "Operatsiya qanday xajmda bo’lishligi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 96,
+    "question": ".Saraton kaxeksiyasi nima",
+    "options": [
+      "O’smaning parchalanishi va metastazlardan organizmning holsizlanishi",
+      "Tana vaznining kamayishi",
+      "A’zo va sistemalar ish faoliyatining buzilishi",
+      "Ishtaxa yo’qolishi, ish qobiliyatining pasayishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 97,
+    "question": ".Radikal operatsiya nima",
+    "options": [
+      "Patologik o’choqni batamom to’liq bartaraf qilish",
+      "Bamorning umumiy ahvolini ma’lum vaqtga yengillashtirish",
+      "Kasallangan a’zoni qisman olib tashlash",
+      "Konservativ davolash."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 98,
+    "question": ".Palliativ operatsiya nima",
+    "options": [
+      "Konservativ davolash",
+      "Kasallangan a’zoni qisman olib tashlash",
+      "Bemorning umumiy ahvolini ma’lum vaqtga yengillashtirish",
+      "Patologik o’choqni batamom to’liq bartaraf qilish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 99,
+    "question": ".Xavfli o’sma uchun quyidagilardan qaysi biri xarakterli emas",
+    "options": [
+      "O’smaning tez o’sishi",
+      "Bemorni ozib ketishi",
+      "Metastaz berishi",
+      "Boshqa organlarga xalaqit berishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 100,
+    "question": ".Reanimatsiya bu…",
+    "options": [
+      "Organizmda regidratatsiya o’tkazish",
+      "Qayta  tiriltirish o’tkazish",
+      "Organizmda dezintaksikatsiya o’tkazish",
+      "Organizmda insulinoterapiya o’tkazish."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 101,
+    "question": ".Klinik o’lim belgilari:",
+    "options": [
+      "A/B va puls aniqlanmaydi,nafas olish keskin kamaygan,  ko`zni yoruglikka",
+      "A/B keskin pasaygan,puls ipsimon, ko`zni yoruglikka reaksiyasi kuzatilmaydi",
+      "Yurak urishi va nafas olish kuzatilmaydi, ko`z qorachiqlari kengayib",
+      "A/B  60/40,puls ipsimon nafas olish yuzaki,  ko`zni yoruglikka reaksiyasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 102,
+    "question": ".Reanimatsiyaning asosiy usullari:",
+    "options": [
+      "Organizmga parenteral usulda dorilar yuvorish",
+      "Umumiy va mahalliy anistiziya usullarini o`tkazish",
+      "Yurakni massaji va o`pka sun`iy ventilyatsiyasi o`tkazish",
+      "O`ksigenoterapiya o`tkazish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 103,
+    "question": ".Yurakni bilvosita massajiga ko`rsatmalar:",
+    "options": [
+      "Stenokardiya hurujida",
+      "Bronhial astma hurujida",
+      "Mustaqil yurak urishi bo`lmaganda.",
+      "Miokard infarkti xurujida."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 104,
+    "question": ".Traxeostomiyaga ko`rsatmalar:",
+    "options": [
+      "Gipoksiya",
+      "Gipertermiya",
+      "Asfiksiya",
+      "Gipertoniya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 105,
+    "question": ". O`pkani sun`iy ventilyatsiyasini samaradorligini  ko`rsatkichlari:",
+    "options": [
+      "Markaziy arteriyalarda puls paydo bo`lishi",
+      "Ko`krak qafasini ekskursiyasini paydo bo`lishi",
+      "Ko`z qorachiqlarini torayishi",
+      "Periferik pulsatsiyani paydo bo`lishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 106,
+    "question": ".Klinik o`lim davomiyligi:",
+    "options": [
+      "7-10 minut",
+      "6-8 minut",
+      "4-6 minut",
+      "5-6 minut."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 107,
+    "question": ".Yurakni massaj qilishda kaft qo`yish nuqtalari:",
+    "options": [
+      "To`sh suyagidan chapda 2-3 qovurgalararo",
+      "To`sh suyagi uchidan 2 barmoq yuqoriga",
+      "To`sh suyagi uchidan 2 barmoq pastiga",
+      "To`sh suyagining paski 3/1 qismida."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 108,
+    "question": ".Agarda reanimatsiyani 1 odam ko`rsatsa, sun`iy nafas va yurakni bilvosita massaj qanday o`tkaziladi:",
+    "options": [
+      "2 puflash-15 ta bosish",
+      "1 puflash-5 ta bosish",
+      "2 puflash-5 ta bosish",
+      "4 puflash-8 ta bosish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 109,
+    "question": ".Nafas olishni tiklash:",
+    "options": [
+      "Ko`krak qafasini massaj qilish",
+      "Oksigenoterapiya",
+      "Sun`iy  nafas berish",
+      "Konikotomiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 110,
+    "question": ".Yuqori nafas yo’llari aspiratsiyasini oldini olish chora- tadbirlari:",
+    "options": [
+      "Bemorni chalqancha yotqazish",
+      "Bemorni boshini tagiga  bolish qo’yish",
+      "Bemor boshini yonboshlatib qo’yish",
+      "Bemor boshini tepaga qaratib qo’yish."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 111,
+    "question": ".Medikamentli defibrilyatsiyada qaysi dorilar ishlatiladi",
+    "options": [
+      "V/ iga 2,4% eufillin",
+      "V//iga 20%li kofein",
+      "V/iga 5%li novokain",
+      "Yurak ichiga 0,1%li adrenalin."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 112,
+    "question": ".Asistoliya bu…",
+    "options": [
+      "Qon aylanishining buzilishi",
+      "Qonda gemoglobin miqdorinig kamayishi",
+      "Yurakni tez-tez urishi",
+      "Yurak urishini toxtashi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 113,
+    "question": ".Miokard infarktida 1- tibbiy yordam:",
+    "options": [
+      "Ensa sohasiga xantal qo’llash",
+      "Til tagiga nitroglitserin berish",
+      "m/oga kardiamin yuborish",
+      "m/oga narkotik analgetik yuborish."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 114,
+    "question": ".Miokard infarktida bemorni tekshirish usuli:",
+    "options": [
+      "Ensefalografiya",
+      "Elektrokardiografiya",
+      "Gastroskopiya",
+      "Rentgenografiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 115,
+    "question": ".Giperkapniya bu…",
+    "options": [
+      "Organizmda kislorodni kamayishi",
+      "Organizmda karbonat angidrit  kamayishi",
+      "Organizmda diurezni kamayishi",
+      "Organizmda karbonat angidritni kopayishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 116,
+    "question": ".Traxeostomiyada qo’llaniladigan asbob:",
+    "options": [
+      "MBU qopchasi",
+      "Tarnovsimon zond",
+      "Laringoskop",
+      "Intubatsion naycha."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 117,
+    "question": ".Shok bosqichlari:",
+    "options": [
+      "Agonal bosqich",
+      "Terminal bosqich",
+      "Torpid bosqich",
+      "Agonal oldi bosqich."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 118,
+    "question": ".Anafilaktik shokda 1-chi yordam:",
+    "options": [
+      "Traxeostomiya qilish",
+      "Umumiy anesteziya qilish",
+      "Yurakni bilvosita massaj qilish",
+      "Desensibilizatsiyalovchi dorilar."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 119,
+    "question": ".Talvasa sindromida reanimatsiya choralari:",
+    "options": [
+      "Tilni tutib turish",
+      "Orqa miya punksiyasi",
+      "Traxeostomiya qilish",
+      "Sun’iy nafas berish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 120,
+    "question": ".Diabetik komada qonni tekshirish usuli:",
+    "options": [
+      "Qonda mochevina miqdorini aniqlash",
+      "Qonda fibrinogen miqdorini aniqlash",
+      "Qonda qand miqdorini aniqlash",
+      "Qonda protrombin miqdorini aniqlash."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 121,
+    "question": ".Gemorragik insult bo’lgan bemorni nazorat usuli:",
+    "options": [
+      "Temperatura varag’ini to’ldirish",
+      "Narkoz kartasini to’ldirish",
+      "Gemodinamik varaqni to’ldirish",
+      "Bemor kundaligini to’ldirish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 122,
+    "question": ".Sun’iy nafas berish qo’l apparati:",
+    "options": [
+      "Bobrov apparati",
+      "AMBU qopchasi",
+      "Intubatsion naycha",
+      "PO-6 apparati."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 123,
+    "question": ". Yurak, nafas to’xtaganda o’tkaziladigan muolajalar:",
+    "options": [
+      "Anesteziya o’tkazish",
+      "Immobilizatsiya o’tkazish",
+      "Yurakni bilvosita massaji, suniy nafas",
+      "Intubatsiya o’tkazish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 124,
+    "question": ".Gipoksiyada qonda quyidagilar rivojlanadi:",
+    "options": [
+      "Alkaloz, gipernatriemiya",
+      "Atsidoz,giperkapniya",
+      "Gipervolemiya, alkaloz",
+      "Giperproteinemiya,atsidoz."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 125,
+    "question": ". O’pka-yurak reanimatsiyasi nima",
+    "options": [
+      "Organizmda regidrotatsiya o’tkazish",
+      "Organizimda tiriltirish o’tkazish",
+      "Organizmda dezintoksikatsiya o’tkazish",
+      "Organizmda immunitetni tiklash"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 126,
+    "question": ".Terminal holatlar-bu…",
+    "options": [
+      "A/Bni keskin ko’tarilishi",
+      "Hayot va o’lim orasidagi o’tkir holat",
+      "A/Bni keskin pasayishi",
+      "O’tkir allergik holat."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 127,
+    "question": ".Klinik o’lim belgilari.",
+    "options": [
+      "Puls aniqlanmaydi, nafas olish keskin kamaygan, ko’zni yorug’likka reaksiyasi",
+      "Nafas olish , nafas olish keskin pasaygan, puls ipsimon",
+      "Yurak urishi va nafas olish kuzatilmaydi, ko’z qorachiqlari kengayib ketgan",
+      "A/B 60/40, puls ipsimon, nafas olish yuzaki, ko’zni yorug’likka reaksiyasi"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 128,
+    "question": ".Terminal holatlar bosqichlari.",
+    "options": [
+      "Erektil faza, torpid faza bosqichlar.",
+      "Krizis faza, lizis faza bosqichlari.",
+      "O’rta, og’ir faza, jon beish,  klinik o’lim bosqichlari.",
+      "Agoniya oldi, agonal, klinik o’lim bosqichlari."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 129,
+    "question": ".Reanimatsiyaning asosiy usullari.",
+    "options": [
+      "Organizmga parenteral usulda dorilar yuborish",
+      "Umumiy va mahalliy anesteziya usullarini o’tkazish",
+      "O’pkani sun’iy ventilyatsiyasi va yurakni massajini o’tkazish",
+      "Markaziy venalarga kateter o’rnatish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 130,
+    "question": ".O’pkani sun’iy ventilyatsiya o’tkazishga ko’rsatmalar.",
+    "options": [
+      "Stenokardiya  xuruji",
+      "Bronxial astma xuruji",
+      "Mustaqil ravishda nafasni yo’qligi",
+      "Yuzaki nafas paydo bo’lganda."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 131,
+    "question": ".Yurakni bilvosita massajiga ko’rsatmalar.",
+    "options": [
+      "Stenokordiya xurujida",
+      "Bronxial astma xurujida",
+      "Mustaqil yurak  urishi bo’lmasligi",
+      "Miokard infarkti xurujida."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 132,
+    "question": ".Spirt orqali oksigenoterapiyaga ko’rsatmalar.",
+    "options": [
+      "Bronxial astma hurujida",
+      "Stenokardiya hurujida",
+      "O’pka shishida",
+      "Miokard infarkti hurujida."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 133,
+    "question": ".Traxeostomiyaga ko’rsatmalar.",
+    "options": [
+      "Gipoksiya",
+      "Gipertermiya",
+      "Asfiksiya",
+      "Gipertoniya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 134,
+    "question": ".Sun’iy nafas o’tkazish shartlari",
+    "options": [
+      "Shikastlanganni barcha vaziyatida yuqori nafas yo’llarini tozalash",
+      "Ko’krak qafasi ko’tarilgan vaziyatda",
+      "Qattiq yuzaga yotqizish, yuqori nafas yo’llarini tozalash",
+      "Ensa sohasiga bolish qo’yish,  yuqori nafas yo’llarini tozalash."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 135,
+    "question": ".O’pkani sun’iy ventilyatsiyasini samaradorligini ko’rsatkichlari.",
+    "options": [
+      "Markaziy arteriyalarda puls payda bo’lishi",
+      "Ko’krak qafasi ekskursiyasini paydo bo’lishi",
+      "Ko’z qorachiqlarini torayishi",
+      "Oyoq-qo’llarni shishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 136,
+    "question": ".Yurakni massajini samaradorligini ko’rsatkichlari.",
+    "options": [
+      "Ko’krak qafasini ekskursiyasini paydo bo’lishi",
+      "Markaziy arteriyalarda puls paydo bo’lishi",
+      "Akrotsianozni kamayishi",
+      "Oyoq-qo’llarni isishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 137,
+    "question": ".Su’niy nafas berish tezligi.",
+    "options": [
+      "I daqiqada 10 – 16 martda",
+      "I daqiqada  6  martda",
+      "I daqiqada 40 – 45 martda",
+      "I daqiqada 30 – 35 martda."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 138,
+    "question": ".Agarda reanimatsiyani bir odam ko’rsatsa, sun’iy nafas va yurakni bilvosida massaji qanday o’tkaziladi.",
+    "options": [
+      "2 puflash-15ta bosish",
+      "1 putlash-5 ta bosish",
+      "2 puflash-5 ta bosish",
+      "4 puflash-8 ta bosish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 139,
+    "question": ".Klinik o’lim davomiyligi.",
+    "options": [
+      "7 -10 minut",
+      "6 -8 minut",
+      "5 -6 minut",
+      "5 – 7 minut"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 140,
+    "question": ".Yurak faoliyatini  tiklash  usullari.",
+    "options": [
+      "Traxeostomiya, konikotoinomiya",
+      "Yurakni uqalash, defibrilyatsiya qilish",
+      "Novokain blokadasini o’tkazish",
+      "Sun’iy nafas berish."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 141,
+    "question": ". Nafas olishni tiklash",
+    "options": [
+      "Ko’krak  qafasini  massaj qilish",
+      "Oksigenoterapiya",
+      "Sun’iy nafas berish",
+      "Konikotomiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 142,
+    "question": ". Agoniya  oldi  holatining klinik belgilari.",
+    "options": [
+      "Es – hushi kirarli – chiqarli, A/B 60 mm.sim.ust.dan past, puls ipsimon",
+      "A/B, Puls aniqlanmaydi, nafas yuq, gipotoniya",
+      "Nafas olish va yurak urishi aniqlanmaydi",
+      "Bemor tormozlangan,taxipnoe, bradikardiya, puls ipsimon."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 143,
+    "question": ".Yuqori nafas  yo’llari  aspiratsiyasini oldini olish chora – tadbirlari.",
+    "options": [
+      ". Bemorni chalqancha  yotqizish",
+      ". Bemorni boshini tagiga bolish qo’yish",
+      ". Bemorni boshini yonboshlatib qo’yish",
+      ". Bemorni o’tkazib qo’yish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 144,
+    "question": ".Gipoksiya  -  bu…",
+    "options": [
+      "A/B ni ko’tarilish.i qonda kislorod kamayishi",
+      "Miya qon tomirida kislorod miqdorini kamayishi",
+      "A/B  ni  pasayishi, qonda kislorod kamayishi",
+      "Tana haroratini ko’tarilishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 145,
+    "question": ".Yuqori nafas yo’llariga  yod jism tushganda yod jismni olish uchun qaysi usul qo’llaniladi.",
+    "options": [
+      "Spassakukotsskiy-Kocheregin suli",
+      "Janiladze usuli",
+      "Safar usuli",
+      "Geymlix usuli."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 146,
+    "question": ".Defibrillyatsiya  o’tkazishga ko’rsatmalar.",
+    "options": [
+      "Yurak fibrillyasiyasida",
+      "Agonal holatda",
+      "Shok holatda",
+      "Astmatik  holatda."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 147,
+    "question": ".Asistoliya  bu….",
+    "options": [
+      "Qon aylanishini buzilishi",
+      "Yurakni tez – tez  urishi",
+      "Yurak  urishini to’xtashi",
+      "Yurak urishini kamayishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 148,
+    "question": ".Biologik o’lim belgilari.",
+    "options": [
+      "Aritmiya",
+      "Asistoliya",
+      "Giperemiya",
+      "Bradipnoe."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 149,
+    "question": ".Miokard  infarktida  1 – tibbiy  yordam.",
+    "options": [
+      "Ensa sohasiga hantal qo’yish",
+      "Til tagiga  nitroglitserin berish",
+      "M/o kardiamin yuborish",
+      "Narkotik analgetik yuborish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 150,
+    "question": ".Bronxial astma  xurujida bemorga  beriladigan vaziyat.",
+    "options": [
+      "Yarim o’tirish vaziyati",
+      "Yonboshlatib yotqizish vaziati",
+      "Chalqancha  yotqizish  vaziyati",
+      "Oyoqni ko’tarib yotqizish  vaziyati."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 151,
+    "question": ".Miokard infarktida bemorni tekshirish usuli.",
+    "options": [
+      "Ensefalografiya.",
+      "Elektrokardiografiya .",
+      "Gastroskopiya.",
+      "Rengenografiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 152,
+    "question": ".Kollapsni klinik belgilari.",
+    "options": [
+      "A/B 60 -90 s. u., puls ipsimon",
+      "A/B 120 -200 s. u., taxikardiya",
+      "A/B 110 – 180 s.u., taxikordiya",
+      "A/B 80 -120 s. u.,  taxikordiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 153,
+    "question": ".Giperkapniya – bu…..",
+    "options": [
+      ". Organizmda  kislorodni kamayishi",
+      ". Organizmda karbonat angidridni kamayishi",
+      ". Organizmda diurezni kamayishi",
+      ". Organizmda  karbonat angidridni ko’payishi ."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 154,
+    "question": ".Namlangan kislorod berish apparati.",
+    "options": [
+      "PO-2 apparati",
+      "Bobrov apparati",
+      "PO-6 apparati",
+      "“AMBU’’ qopchasi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 155,
+    "question": ".Travmatik shokda  1 – tibbiy  yordamdagi dori vositalari.",
+    "options": [
+      "Antigistamin dori vositasi",
+      "Spazmolitiklar",
+      "Narkotik analgetiklar",
+      "Bronholitiklar."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 156,
+    "question": ". Shok bosqichlari.",
+    "options": [
+      "Agonalva preagonal bosqichlari",
+      "Terminal bosqichlari",
+      "Erektil va torpid bosqich",
+      "Klinik o’lim  bosqichi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 157,
+    "question": ".Gipoglikemik koma – qonda..",
+    "options": [
+      "Qand miqdorining oshishi.",
+      "Mochevina miqdorining oshishi.",
+      "Qand miqdorini  kamayishi.",
+      "Fibrinogen  miqdorini kamayishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 158,
+    "question": ".Anafilaktik shokda reanimatsiya choralari.",
+    "options": [
+      "Traxeostomiya qilish",
+      "Konikotomiya qilish",
+      "Desensibilizasiyalovchilar",
+      "Yurakni bilvosita massaj qilish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 159,
+    "question": ". Eklampsik  komani belgilari.",
+    "options": [
+      "A/B pasayishi, teri rangi oqarishi",
+      "A/B ko’tarilishi shishlar paydo bo’lishini",
+      "A/B ko’tarilishi va talvasa kuzatilishi",
+      "A/B keskin pasayishi, puls ipsimon."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 160,
+    "question": ".Gemorragik shok sababi.",
+    "options": [
+      "O’tkir nafas yetishmovchilig",
+      "O’tkir yurak yetishmovchiligi.",
+      "O’tkir qon yoqotish",
+      "O’tkir temir yetishmovchiligi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 161,
+    "question": ".Talvasa sindromida reanimatsiya chorasi.",
+    "options": [
+      "Tilni tutib turish",
+      "Orqa miya punksiyasi o’tkazish",
+      "Traxeostomiya qilish",
+      "Narkoz berish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 162,
+    "question": ".Diabetik komada qonni bioximik tekshirish usuli.",
+    "options": [
+      "Qonda mochevina miqdorini aniqlash",
+      "Qonda fibrinogen miqdorini aniqlash",
+      "Qonda qand miqdorini aniqlash",
+      "Qonda protrombin miqdorini aniqlash."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 163,
+    "question": ".Stenokardiyada  I – tib yordam.",
+    "options": [
+      "Kardiamin  m/o",
+      "Nitroglitserin  til ostiga",
+      "Baralgin v/I",
+      "Strofantin   v/i."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 164,
+    "question": ".Gemorragik insult bo’lgan bemorni nazorat  usuli.",
+    "options": [
+      "Temperatura varag’ini to’ldirish",
+      "Narkoz kartasini to’ldirish",
+      "Gemodinamik varag’ini to’ldirish",
+      "Bemorni kundaligini to’ldirish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 165,
+    "question": ".Qorinchalar fibrillyatsiyasi kuzatilayotgan bemorni nazorati qaysi apparatda o’tkaziladi.",
+    "options": [
+      "Elektrokardiomonitorda",
+      "PO –6  apparatida",
+      "“AMBU”  qopchasi",
+      "“Bobrov” apparati."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 166,
+    "question": ".Sun’iy nafas berish qo’llaniladigan apparat.",
+    "options": [
+      "“Bobrov “  apparati",
+      "“AMBU” qopchasi",
+      "Traxeostomik  kanyula",
+      "PO – 6 apparati."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 167,
+    "question": ".Gipoksiyada qonda qo’yidagilar  rivojlanadi;",
+    "options": [
+      "Alkoloz, gipernatriemiya",
+      "Atsidoz, giperkapniya",
+      "Gipervolemiya, alkoloz",
+      "Giperproteinemiya, atsidoz."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 168,
+    "question": ".Yurak urishini tiklash usuli;",
+    "options": [
+      "Novokain blokadasini o’tkazish",
+      "Oksigenoterapiya",
+      "Traxeostomiya",
+      "Yurakni massaj qilish, yurak defibrilyatsiyasi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 169,
+    "question": ".Dori   darmonlar  bilan yurak faoliyatini tiklash.",
+    "options": [
+      "2,4 %  eufilin eritmasi",
+      "Kardiamin eritmasi",
+      "0,1 %  adrenalin eritmasi",
+      "20 % li kofein eritmasi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 170,
+    "question": ".Nafasni tiklash usuli:",
+    "options": [
+      "To’sh suyagini pastki qismida massaj qilish",
+      "Boshni pastlatib oyoqni ko’tarish",
+      "Chekkaga nashatir spirtini surish va xidlatish",
+      "O’pkani sun’iy ventilyatsiya qilish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 171,
+    "question": ". Predagonal xolat belgilari:",
+    "options": [
+      "A/B va puls aniqlanmaydi, ko’z reflekslari yo’q teri oqargan",
+      "Nafas va yurak urishi yo’q , k/B 60 mm.sim ust.dan past ,ko’z qorachiqlari",
+      "Es-xush kirar chiqar A/B 60 mm.sim ust.dan past, puls ipsimon, nafas yuzaki",
+      "Bemor bezovta, taxikardiya, gallyutsinatsiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 172,
+    "question": ".Yurakni bilvosita massaj qilishga ko’rsatmalar;",
+    "options": [
+      "Bronxial astma xurujida, nafas olishning qiyinlashuvi",
+      "Stenokardiya  xurujida, entikish",
+      "Mustaqil yurak urishni to’xtashi, nafas olishning to’xtashi",
+      "Yurak jarohati, entikish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 173,
+    "question": ".Traxeostamiya uchun ko’rsatmalar:",
+    "options": [
+      "Gipoksiya",
+      "Gipotoniya",
+      "Gipertoniya",
+      "Asfiksiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 174,
+    "question": ".Reanimatsiya o’tkazishda dori darmonlar quyidagi yo’l bilan yuboriladi;",
+    "options": [
+      "Muskul orasiga, vena  ichiga",
+      "Muskul orasiga, nafas orqali, teri ostiga",
+      "Faqat vena ichiga va yurak ichiga",
+      "Teri ichiga va teri ostiga."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 175,
+    "question": ". Es hush yo’qolganda o’lim belgilari:",
+    "options": [
+      "Ko’z qorachig’ining kengayishi, nafas va yurak  urishi yo’q",
+      "Ko’z qorachig’ining kengayishi, A/B va puls yo’q, qo’l-oyoqlar sovuq.",
+      "Mug’uz pardasi xiralashgan, mushak ko’zi siptomi aniqlanadi, badan sovuq.",
+      "Ko’z qorachig’ining kengayishi, uyqu arteriyasida puls bilinar bilinmas"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 176,
+    "question": ".Terminal  holat bosqichlari:",
+    "options": [
+      "Erektil, torpid, klinik o’lim fazalari",
+      "Lizis, krizis, agonal fazalar",
+      "Preagoniya, agoniya, klinik o’lim",
+      "Yengil, o’rtacha og’ir, o’ta og’ir fazalar."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 177,
+    "question": ".Reanimatsiyani asosiy usullari:",
+    "options": [
+      "Dori-darmonlarni parenteral yuborish",
+      "Novokain blokadasinini o’tkazish",
+      "Sun’iy nafas berish va yurakni  yopiq massaj qilish",
+      "Oksigenoterapiya, yurakni yopiq massaj qilish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 178,
+    "question": ".O’pkani sun’iy ventsilyatsiya o’tkazish uchun ko’rsatmalar:",
+    "options": [
+      "Bronxial astma xuruji.",
+      "Is gazi bilan zaxarlanish.",
+      "Yurak astmasidagi nafas yetishmovchiligi.",
+      "Mustaqil nafas yo’qolishi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 179,
+    "question": ".Reanimatsiya bo’limida quyidagi tadbirlar o’tkaziladi;",
+    "options": [
+      "Shikastlanishda 1-yordam ko’rsatish",
+      "Jonlantirish",
+      "Reabilitatsiya  o’tkaziladi",
+      "Xirurgik operatsiya o’tkaziladi ."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 180,
+    "question": ". Reanimatsion tadbir o’tkazish uchun quyidagi asboblar zarur:",
+    "options": [
+      "Duodenal zond",
+      "Sistoskop",
+      "Laringoskop",
+      "Rektoskop."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 181,
+    "question": ".Reanimatsiya  tadbirlarini o’tkazishda 2 ta odam qatnashganda 1 minutda;",
+    "options": [
+      "Yurak massaji 15 marta va sun’iy nafas 2 marta beriladi",
+      "Yurak massaji 10 marta va sun’iy nafas 5 marta beriladi",
+      "Yurak massaji 100 marta va sun’iy nafas 6 marta beriladi",
+      "Yurak massaji 50 marta va sun’iy nafas 10 marta b eriladi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 182,
+    "question": ". Hushsiz bemorlarda qusuq massalaridan aspiratsiya  oqibatida asfiksiya kuzatilsa hamshira taktikasi qanday bo’ladi.",
+    "options": [
+      "M/o  spazmolitiklarni qo’llash, namlangan kislorod berish",
+      "Sun’iy nafas  berish, spazmolitiklarni qo’llash",
+      "Nafas yo’llarini o’tkazuvchanligini ta’minlab sun’iy nafas berish",
+      "Spazmolitiklar qilish, yurakni massaj qilish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 183,
+    "question": ".Reanimatsiya tibbiyotning quyidagi yo’nalishini o’rganadi.",
+    "options": [
+      "Regidratatsiya uslublarini",
+      "Organizmning tiriltirish uslullarini",
+      "Immunitetni tiklash uslublarini",
+      "Xirurgir davolash usullarini."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 184,
+    "question": ". Terminal holat bu:",
+    "options": [
+      "A/B ni keskin ko’tarilishi, kriz boshlanishi",
+      "Organizmning hayot  va o’lim  o’rtasidagi holati.",
+      "A/B ni keskin tushib ketishi va shok xolati.",
+      "Bemorni litargik uyquvga ketishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 185,
+    "question": ".Yurak funksiyasini nazorat qilish uchun qaysi tekshirish usuli qo’llaniladi;",
+    "options": [
+      "Tomografiya",
+      "Elektrokardiografiya",
+      "Rentgenografiya",
+      "Ultra tovush tekshiruvi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 186,
+    "question": ".Kollapsda nima ro’y beradi.",
+    "options": [
+      "MNS ning funksiyasi buziladi",
+      "Nafas a’zolari funksiyasi buziladi",
+      "Qon tomir tizimini funksiyasi buziladi",
+      "Jigar, buyrak faoliyati buziladi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 187,
+    "question": ".Yurak fibrillyatsiyasi nima.",
+    "options": [
+      "Yurakni sistolada to’xtab qolishi",
+      "Yurak muskullarining birdaniga qisqarishi",
+      "Yurak muskullarining betartib qisqarishi",
+      "Yurak o’tkazuvchanligini buzilishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 188,
+    "question": ".Defibrillyatsiyani  necha  kishi  bajaradi.",
+    "options": [
+      "1 ta",
+      "2 ta",
+      "3 ta",
+      "5 ta."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 189,
+    "question": ".Defibrillyatsiyani  boshlashdan avval  o’pka – yurak reanimatsiyasi o’tkazilib turilishi kerak;",
+    "options": [
+      "Bemorni tezroq  jonlantirish uchun",
+      "Yurakni ishlatib yuborish uchun",
+      "Yurak muskullarini gipoksiyasini  oldini olish uchun",
+      "Pulsni sanash uchun."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 190,
+    "question": ".Yurak fibrillyatsiyasi  qaysi apparat orqali aniqlash mumkin.",
+    "options": [
+      "Defibrillyator",
+      "Elektroensefallograf",
+      "Elektrokardiogrof",
+      "Tonometr."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 191,
+    "question": ". Defibrillyatsiya  qilish uchun  elektrodlarga qo’yiladigan salfetka  qaysi suyuqlikda namlanishi kerak.",
+    "options": [
+      "Oddiy suv",
+      "Distillangan suv",
+      "Etil spirit",
+      "Natriy chloridning fizologik eritmasi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 192,
+    "question": ". Uremik komada  qon zardobida qaysi modda oshib ketadi.",
+    "options": [
+      "Bilirubin",
+      "Oqsil",
+      "Mochevina",
+      "Gylukoza."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 193,
+    "question": ".Giperglikemik komada  qon zardobida  qaysi modda oshib ketadi.",
+    "options": [
+      "Bilirubin",
+      "Oqsil",
+      "Mochevina",
+      "Glyukoza."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 194,
+    "question": ".Yurak to’xtaganda jonlantirish uchun o’tkaziladigan tadbirlar.",
+    "options": [
+      "Pulsni sanash va EKG o’tkazish",
+      "Sun’iy nafas  berish va defibrillatsiya.",
+      "Yurak - o’pka reanimatsiyasi va defibrilyatsiyasi",
+      "Yurakni  massaj qilish va EKG o’tkazish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 195,
+    "question": ".Yuqori nafas yo’llariga  yod jism tushganda zudlik bilan sun’iy nafas berish uchun qaysi usul qo’llaniladi.",
+    "options": [
+      "Og’izdan – og’izga",
+      "Ogizdan – burunga",
+      "Intubatsiya",
+      "Traxeostomiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 196,
+    "question": ". Yurak to’xtashining turi.",
+    "options": [
+      "Bradikardiya ,  apnoe",
+      "Taxikardiya , apnoe",
+      "Apnoe asistoliya",
+      "Asistoliya , qorinchalar fibrilyatsiyasi, apnoe."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 197,
+    "question": ". Birlamchi reanimatsiya  muolajalarining  effektivlik  belgilari qaysilari.",
+    "options": [
+      "Puls va nafas paydo bo’lishi",
+      "Teri qoplamlarini ko’karishi",
+      "Ko’z qorachigi yoruglikka ta’sirini bo’lmasligi",
+      "ABni o’zgarishsiz bo’lishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 198,
+    "question": ". Yurakni su’niy massaj qilganimizda yurakdagi qon qayoqqa harakat qiladi.",
+    "options": [
+      "Venalarga",
+      "Kapillyarlarga",
+      "Aortaga",
+      "O’pkaga."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 199,
+    "question": ". Sun’iy nafas berganda nafas  chiqarish qanaqa bo’ladi.",
+    "options": [
+      "Aktiv",
+      "Passiv",
+      "Yarim  aktiv",
+      "Yarim passiv."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 200,
+    "question": ".Agonal oldi holatning klinik simptomlarini aniqlash.",
+    "options": [
+      "Agonal holat klinik belgilari",
+      "Qorachiq  reflekslari saqlangan",
+      "Qorachiq  kengaygan",
+      "Arterial bosim 80 mm simob ustunida."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 201,
+    "question": ".Agonal holat klinik belgilari.",
+    "options": [
+      "Nafas oilsh chuqur",
+      "Nafas olish yuzaki",
+      "Hushsiz",
+      "Arterial bosim 60 mm sim. ust."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 202,
+    "question": ". Tashqi yurak massajini qilishda qanday asoratlar bo’lishi mumkin.",
+    "options": [
+      "Jigarning lat yeyishi",
+      "Buyrakning jarohatlanishi va lat yeyishi",
+      "Qovurg’alar sinishi",
+      "Qorinchalar fibrillyatsiyasi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 203,
+    "question": ".O’pka ventillyatsiyasi  deb nimaga aytiladi.",
+    "options": [
+      "Nafas myshaklarining  xarakati",
+      "O’pka bo’shligiga havo kiritishiga",
+      "Nafas to’xtashi",
+      "Tashqi muhit bilan o’pka to’qimasi o’rtasidagi gazlar almashinuviga."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 204,
+    "question": ".Biologik o’lim belgilari",
+    "options": [
+      "Puls ipsimon",
+      "Patologik nafas",
+      "Ko’z qorachig’ining kengayishi",
+      "A/B pasayishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 205,
+    "question": ". Infarkt miokardining asorati.",
+    "options": [
+      "Travmatik shok",
+      "Kardiogen shok",
+      "Elektroshok",
+      "Gipovolemik shok."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 206,
+    "question": ".Travmatik shokning qanday turlari bor.",
+    "options": [
+      "Travmatik, gemorragik",
+      "Travmatik, kuyish, sovuq olish",
+      "Travmatik   kardiogen",
+      "Travmatik, elektroshok, gipovolemik."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 207,
+    "question": ".Sirkulyatsiyadagi qon hajmining necha foizi  yo’qotilganda gemorragik shok II-darajasi rivojlanishi mumkin.",
+    "options": [
+      "10-15 %",
+      "15 -20 %",
+      "5 %",
+      "25 -30 %."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 208,
+    "question": ". Shikaslanish shoki qaysi shok bilan ko’pincha birgalikda uchraydi.",
+    "options": [
+      "Gipovolemik",
+      "Anafilaktik",
+      "Gemorragik",
+      "Elektroshok."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 209,
+    "question": ".Anafilaktik shokda  birinchi yordamda qanday preparatlar beriladi.",
+    "options": [
+      "Adrenalin, kardiamin, suprastin",
+      "Prednizolon, ampisillin",
+      "Adrenalin, prednizolon, suprastin, laziks",
+      "Suprastin, kaliy chlorid."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 210,
+    "question": ".Shikastlanish shoki qanday bosqichlarda kechadi.",
+    "options": [
+      "Erektil, torpid",
+      "Yengil, o’rtacha og’ir, og’ir",
+      "Agonal oldi, agonal",
+      "Birlamchi, ikkilamchi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 211,
+    "question": ".Koma holatini kelib chiqishida dastlab qaysi organ faoliyati buzilishi namoyon bo’ladi.",
+    "options": [
+      "Yurak",
+      "O’pka",
+      "Miya",
+      "Jigar."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 212,
+    "question": ". Nafas to’xtaganda 1 daqiqada necha  marta sun’iy nafas beriladi.",
+    "options": [
+      "6 marta",
+      "10 – 12 marta",
+      "40 – 50 marta",
+      "15 – 6 marta."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 213,
+    "question": ".Yurak to’xtaganda  1 daqiqada necha martda yurak uqalanadi.",
+    "options": [
+      "20 – 30 marta",
+      "60 marta",
+      "74 marta",
+      "100 marta."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 214,
+    "question": ".Qanday shok bo’lmaydi.",
+    "options": [
+      "Kuyish shoki",
+      "Travmatik shok",
+      "Gemorragik shok",
+      "Giperglikemik shok."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 215,
+    "question": ". Miokard infarktida shoshilinch yordam nimadan boshlanishi kerak.",
+    "options": [
+      "Gormonal terapiya",
+      "Qon chiqarish",
+      "Antibakterial terapiya",
+      "Og”riq qoldirish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 216,
+    "question": ".Koma holati uchun xos  bo’lgan o’zgarishlar.",
+    "options": [
+      "Hushning yuqolishi, reflekslarning so’nishi",
+      "Bemorni qo’zg’alishi, A/B ni ko’tarilishi, puls tezlashishi",
+      "A/B ni pasayishi, pul’s sekinlashishi",
+      "Teri oqarishi, sovuq  ter bilan qoplanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 217,
+    "question": ".Giperglikemik koma klinik belgilarini ko’rsating.",
+    "options": [
+      "To’satdan hushidan ketishi, tirishish, ko’z olmalari  taranglashgan",
+      "Keskin sariqlik teri ostiga qon quyilishi",
+      "Patologik nafas mushaklar tirishishi, bradikardiya.",
+      "Bemor hushini yo’qolishi,teri quruq, gipotoniya, og’izdan aseton hidi keladi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 218,
+    "question": ".Klinik o’limni  qanday tushunasiz.",
+    "options": [
+      "Yurak va nafasning to’xtashi, modda almashinuvi saqlanmagan",
+      "Yurak va nafasning to’xtashi, modda almashinuvi saqlangan",
+      "Yurak urishi va nafas olish sekinlashgan",
+      "Arterial bosim pasayishi, puls sekinlashishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 219,
+    "question": ". Sun’iy nafas berish va yurakni uqalash qanday nisbatda olib boriladi.",
+    "options": [
+      "1:2 ga",
+      "1:3 ga",
+      "30:2 ga",
+      "1:10 ga ."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 220,
+    "question": ".Giperglikemik komada qaysi dori vositalari qo’llaniladi.",
+    "options": [
+      "40% li glyukoza",
+      "5% li glyukoza",
+      "10% li glyukoza",
+      "Insulin."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 221,
+    "question": ". Gipoglikemik komaga xos belgilar qanday.",
+    "options": [
+      "Teri nam,ko’z olmasi bosimi baland",
+      "Teri  va shillik qavatning quruqligi, ko’z olmasi  yumshoq",
+      "Terida azot kristalining aniqlanishi,atseton xidining kelishi",
+      "Terining sargayishi,badanda yulduzchalar,qon quyulishining paydo bo’lishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 222,
+    "question": ".Gipoglikemik komada reanimatsiya tadbirlari.",
+    "options": [
+      "Insulin 20 TB yuborish",
+      "Insulin 40 TB yuborish",
+      "Glyukoza 40% li 40 ml venaga yuborish",
+      "Laziks 4 ml muskul orasiga."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 223,
+    "question": ".Qonga ta’sir etuvchi zaharli moddalar qaysilar.",
+    "options": [
+      "Is gazi, selitra, anelin",
+      "Alkogol , narkotiklar",
+      "Og’ir metal tuzlari, margumish",
+      "Alkoloid saqlovchi o’simliklar."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 224,
+    "question": ".O’tkir zaharlanishda shoshilinch yordam ko’rsatishga qaysilar kiradi.",
+    "options": [
+      "Zudlik bilan zaharli moddani organizmdan chiqarib tashlash",
+      "O’rganizmni faol usulda detoksikatsiya qilish",
+      "Maxsus antidotli davoni qo’llash simptomatik davolash",
+      "Yuqoridagilarni barchasi to’g’ri."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 225,
+    "question": ".Miokard infarktning sabablariga kirmaydi …",
+    "options": [
+      "Ateroskleroz",
+      "Tromboz va  e’mboliya",
+      "Yurak toj arterialarning yorilishi",
+      "Yurak mushaklarining betartib qisqarishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 226,
+    "question": ".Ovqatdan zaharlanganda tez yordam choralariga kirmaydi",
+    "options": [
+      "Me’da yuviladi",
+      "Tozalovchi huqna qilinadi",
+      "Botulizmga qarshi zardob yuboriladi",
+      "Natriy sulfat,Karlovi-vari,lirtin tuzlari ichishga beriladi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 227,
+    "question": ".Buyrak jomidan toshni olib tashlash operatsiyasi nima deyiladi",
+    "options": [
+      "Pielolitotomiya",
+      "Nefrolitotomiya",
+      "Sistolitotomiya",
+      "Nefroektomiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 228,
+    "question": ".Quydagi tekshiruv usullarini qaysi biri qorin bo’shlig’i organlarini tekshirishda qo’llanilmaydi",
+    "options": [
+      "Gastroskopiya",
+      "Duodenoskopiya",
+      "Laporoskopiya",
+      "Sistoskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 229,
+    "question": ".Bemorda “kofe quyuqasisimon” qusish va najas qorayishi kuzatilshi qaysi kasallikka  xos",
+    "options": [
+      "Gemorragik gastrit",
+      "Me’da o’smasining chirishi",
+      "Me’da yarasidan qon ketishi",
+      "Ichakdan qon ketishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 230,
+    "question": ".O’tkir appenditsit nima",
+    "options": [
+      "Ko’richakning yallig’lanishi",
+      "Ingichka ichakning yorilishi",
+      "Chuvalchangsimon o’simtaning o’tkir yallig’lanishi",
+      "Chuvalchangsimon o’simtaning raki."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 231,
+    "question": ".Bemorning rangi oqargan, madorsizlangan, orqa chiqaruv teshigi tugunchalar bo’lib, ich kelgandan keyin pushti rangli qon oqishidan shikoyat qilmoqda.Bu  belgilar qaysi kasallikda uchraydi",
+    "options": [
+      "To’g’ri ichak polipi",
+      "Orqa chiqaruv teshigi yoriqlari",
+      "Bavosil",
+      "Paraproktit."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 232,
+    "question": ".To’g’ri  ichak shilliq pardasini ko’zdan kechirish nima deb ataladi",
+    "options": [
+      "Sistoskopiya",
+      "Ezofagoskopiya",
+      "Gastroskopiya",
+      "Rektoskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 233,
+    "question": ".Paraproktit nima",
+    "options": [
+      "To’g’ri ichak atrofidagi klechatkaning yallig’lanishi",
+      "Plrvra pardalarining yallig’lanishi",
+      "Ichaklar yallig’lanishi",
+      "Parietal qorin pardalarining yallig’lanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 234,
+    "question": ".Buyrak sanchig`i xurujida birinchi yordam nimadan iborat",
+    "options": [
+      "Issiq muolaja, spazmolitiklar, diuretiklar",
+      "Issiq muolaja, spazmolitiklar, antikoogulyantlar",
+      "Issiq muolaja, spazmolitiklar, garmonlar",
+      "Muz xalta, spazmolitiklar, diuretiklar."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 235,
+    "question": ".Buyrakni xirurgik yo`l bilan olib tashlash:",
+    "options": [
+      "Nefrektomiya",
+      "Adenoektomiya",
+      "Nefrolitotomiya",
+      "Urektomiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 236,
+    "question": ".Normada qovuqning sig`imi qanchaga teng",
+    "options": [
+      "200-300 ml",
+      "90-100 ml",
+      "1000-1500 ml",
+      "450-500 ml."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 237,
+    "question": ".Siydik tarkibida qon bo`lishi nima deyiladi",
+    "options": [
+      "Gematuriya",
+      "Proteinuriya",
+      "Piuriya",
+      "Pollakuriya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 238,
+    "question": ".Siydik tarkibida yiring paydo bo`lishi:",
+    "options": [
+      "Proteinuriya",
+      "Gematuriya",
+      "Pollakuriya",
+      "Piuriya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 239,
+    "question": ".Yorg`oqning yalliglanishi nima deyiladi",
+    "options": [
+      "Balonopastit",
+      "Sistit",
+      "Orxit",
+      "Epididemit."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 240,
+    "question": ".Siydik yo`lidan toshni olib tashlash:",
+    "options": [
+      "Nefrolitotomiya",
+      "Uretrolitotomiya",
+      "Piyelolitotomiya",
+      "Nefroektomiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 241,
+    "question": ".Siydik ajralib chiqishining to`xtatishi:",
+    "options": [
+      "Oligouriya",
+      "Nikturiya",
+      "Anuriya",
+      "Dizuriya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 242,
+    "question": ".Diurezni barqaror pasayishi nima deyiladi",
+    "options": [
+      "Enurez",
+      "Dizuriya",
+      "Oligouriya",
+      "Nikturiya."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 243,
+    "question": ".Diurezni ko`payishi nima deyiladi",
+    "options": [
+      "Anuriya",
+      "Oligouriya",
+      "Poliuriya",
+      "Pollakuriya"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 244,
+    "question": ".Siydik chiqarish ritmining tezlashishi nima deyiladi",
+    "options": [
+      "Pollakuriya",
+      "Oligouriya",
+      "Dizuriya",
+      "Poliuriya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 245,
+    "question": ".Pionefroz deb nimaga aytiladi",
+    "options": [
+      "Buyrak atrofidagi yog` kletchatkasining yallig`lanishi",
+      "Siydik nayining yallig`lanishi",
+      "Qovuqning yallig`lanishi",
+      "Buyrakning yiringlab ketishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 246,
+    "question": ".Fimoz qanday kasallik",
+    "options": [
+      "Olat boshchasining yallig`lanishi",
+      "Prostata bezining yallig`lanishi",
+      "Tuxumdonning yallig`lanishi",
+      "Chekka kertmak teshigining yallig`lanishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 247,
+    "question": ".Fimoz qanday davolanadi",
+    "options": [
+      "Mahalliy vanna qo`llash",
+      "Antibiotiklar qo`llash",
+      "Sulfanilamidlar qo`llash",
+      "Xirurgik davo qo`llash."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 248,
+    "question": ".Qaysi tekshirish usuli buyrak-tosh kasalligini tasdiqlaydi",
+    "options": [
+      "Ekskretor urografiya",
+      "Sistoskopiya",
+      "Rentgenografiya",
+      "Hamma javob to`g`ri."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 249,
+    "question": ".Preparatlarning qaysi biri biologik antiseptik vositalarga kiradi",
+    "options": [
+      "Fermentlar, lyugol eritmasi",
+      "Fermentlar, sulema eritmasi",
+      "Fermentlar, qon, zardoblar",
+      "Fermentlar, karbol kislotasi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 250,
+    "question": ".Operatsiya maydoniga qaysi usulda ishlov beriladi",
+    "options": [
+      "Spasokukotskiy-Kochergin usuli",
+      "Bruni usuli",
+      "Alfeld usuli",
+      "Filonchikov-Grossix usuli."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 251,
+    "question": ".Chok materiallarini qaysi biri surilib ketish xususiyatiga ega",
+    "options": [
+      "Ipak",
+      "Ketgut",
+      "Soch tolasi",
+      "Kapron."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 252,
+    "question": ". Paraproktit – bu qaysi to’qimaning  yallig’lanishi:",
+    "options": [
+      "Bavosil tugunlar",
+      "Orqa chiqaruv teshik sfinkteri",
+      "To’gri ichak shillik pardasi",
+      "To’g’ri ichak atrofidagi kletchatka"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 253,
+    "question": "Komatoz bemorni holatini aniqlashda qanday shkaladan foydalaniladi",
+    "options": [
+      "Apgar shkalasi",
+      "Glazgo shkalasi",
+      "Kernig shkalasi",
+      "Aldrete shkalasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 254,
+    "question": "Glazgo shkalasi nechta parametrni baholaydi",
+    "options": [
+      "3 ta",
+      "4 ta",
+      "5 ta",
+      "2 ta"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 255,
+    "question": "Komatoz bemorni boshini qanday holatda ushlab turish kerak",
+    "options": [
+      "Yonboshga burilgan",
+      "Tik holatda",
+      "Teskari holatda",
+      "Orqaga egilgan ?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 256,
+    "question": "Komatoz bemorda eng xavfli asorat",
+    "options": [
+      "Nafas yo‘lining yopilishi",
+      "Qon ketish",
+      "Mushaklar spazmi",
+      "Yurak aritmiyasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 257,
+    "question": "Komatoz holatda nafas to‘xtasa nima qilinadi",
+    "options": [
+      "Sun’iy nafas va yurak massaji",
+      "Kislorod beriladi",
+      "Dori yuboriladi",
+      "Sovuq suv bilan yuz yuviladi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 258,
+    "question": "Komatoz bemorga og‘iz orqali dori berish mumkinmi",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat suyuq dori",
+      "Faqat shifokor ruxsati bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 259,
+    "question": "Komatoz bemor og‘zidan qusindi chiqsa nima qilinadi",
+    "options": [
+      "Nafas yo‘li tozalanadi",
+      "Dori yuboriladi",
+      "Qon bosimi o‘lchanadi",
+      "Yurak urishi tekshiriladi ?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 260,
+    "question": "Komatoz holatning sababi bo‘lishi mumkin:",
+    "options": [
+      "Miya shikastlanishi",
+      "Yurak kasalligi",
+      "O‘pka yallig‘lanishi",
+      "Oshqozon yarasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 261,
+    "question": "Uremik koma sababi:",
+    "options": [
+      "Buyrak yetishmovchiligi",
+      "Qon ketishi",
+      "Yurak xuruji",
+      "Miya gemorragiyasi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 262,
+    "question": "Komatoz bemorda tana harorati pasaysa bu nimani bildiradi",
+    "options": [
+      "Markaziy asab tizimi faoliyati susayganini",
+      "Qon bosimi ko‘tarilganini",
+      "Yurak urishi tezlashganini",
+      "Nafas chuqurlashganini ?"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 263,
+    "question": "Komatoz holatda eng muhim tashxis vositasi:",
+    "options": [
+      "Glazgo shkalasi",
+      "Qon bosimi o‘lchash",
+      "EKG",
+      "Termometriya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 264,
+    "question": "Komatoz holatda og‘iz va burun atrofini nima bilan tozalash kerak",
+    "options": [
+      "Steril paxta yoki doka bilan",
+      "Quruq sochiq bilan",
+      "Qog‘oz bilan",
+      "Antiseptik suyuqlik bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 265,
+    "question": "Komatoz holatda bemorni doimiy kuzatish nima uchun kerak",
+    "options": [
+      "Hayotiy funksiyalarni baholash uchun",
+      "Ovqatlanishini nazorat qilish uchun",
+      "Qon olish uchun",
+      "Yotish holatini o‘zgartirish uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 266,
+    "question": "Komatoz holat asoratlarining oldini olish uchun nima qilinadi",
+    "options": [
+      "Nafas yo‘li ochiq tutish",
+      "Qon bosimini pasaytirish",
+      "Dori dozasini kamaytirish",
+      "Bemorni o‘tirg‘izish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 267,
+    "question": "Komatoz bemor hushiga kelsa birinchi navbatda nima tekshiriladi",
+    "options": [
+      "Hayotiy belgilar",
+      "Qon bosimi",
+      "Yurak urishi",
+      "Harorati"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 268,
+    "question": ". Me’dadan qon ketish nima",
+    "options": [
+      "Me’da yoki o‘n ikki barmoqli ichak tomirlaridan qon chiqishi",
+      "Qonning burundan chiqishi",
+      "Ichak tutilishi",
+      "Nafas yo‘lidan qon chiqishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 269,
+    "question": ".Gemarragik shokda  birinchi yordamda qanday preparatlar beriladi.",
+    "options": [
+      "Adrenalin, kardiamin, suprastin",
+      "Prednizolon, ampisillin",
+      "Ditsinon, etamzilat natriy",
+      "Suprastin, kaliy chlorid."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 270,
+    "question": "Shok holatlarida  eng muhim tashxis vositasi:",
+    "options": [
+      "Arterial bosim, puls",
+      "Qon bosimi o‘lchash",
+      "EKG",
+      "Termometriya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 271,
+    "question": "O’tkir zaharlanishda shoshilinch yordam ko’rsatishga qaysilari kiradi",
+    "options": [
+      "Zudklik bilan zaharli moddani organizmdan chiqarish",
+      "Organizmni faol usulda detoksikatsiya qilish",
+      "Maxsus antidotli davoni qo’llash",
+      "Yuqoridagilarni barchasi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 272,
+    "question": "Reanimatalogiya qanday fan",
+    "options": [
+      "Biologik o’limdan tiriltirish usullarini o’rgatuvchi fan",
+      "Terminal holatdagi bemorlarni qayta tiriltirishni o’rgatuvchi fan",
+      "Immunitetni tiklash uslublarini",
+      "Somatik kasallarni o’rgatadi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 273,
+    "question": "Bemorning o’ng yonboshi sohasida simillangan og’riq paydo bo’lsa , siz nima qilasiz",
+    "options": [
+      "“Tez yordam” mashinasini chaqiramiz",
+      "Og’riq qoldiruvchi berib, urab yotqizib quyamiz",
+      "Tozalovchi huqna qilamiz",
+      "Me’da zond kiritib sifon usulida yuvamiz"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 274,
+    "question": "Qaysi churralar operatsiyasiz davolanadi",
+    "options": [
+      "Qorin churrasi, bel churrasi",
+      "Chov churrasi, kindik churasi",
+      "Son churrasi, umurtqa churrasi",
+      "Bolalarda kindik churrasi"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 275,
+    "question": "Obleteratsiyalovchi aterosklerozning kelib chiqish sabablari:",
+    "options": [
+      "Oqsil modda almashinuvining buzilishi",
+      "Mineral moddalar almashinuvining buzilishi",
+      "Yog' moddalar almashinuvining buzilishi",
+      "Uglevod moddalar almashinuvining buzilishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 276,
+    "question": "Tromb hosil bo'lish sabablari:",
+    "options": [
+      "Qon tomirlar devorini o'tkazuvchanligini buzilishi",
+      "Qonda eritrositlar cho'kishini tezlashishi",
+      "Qonni ivuvchanligini oshishi",
+      "Qonni ivuvchanligini pasayishi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 277,
+    "question": "Qon tomirlar patologiyasiga kiruvchi kasalliklar:",
+    "options": [
+      "Angioma",
+      "Limfoadenit",
+      "Obleteratsiyalovchi ateroskleroz",
+      "Limfongit."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 278,
+    "question": "Obleteratsiyalovchi aterosklerozda asosan qaysi qon tomir kasallanadi",
+    "options": [
+      "O'rta arteriyalar",
+      "Kapillyarlar",
+      "Venalar",
+      "Arteriya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 279,
+    "question": "Obliteratsiyalovchi  endoartritning asosiy klinik belgisi:",
+    "options": [
+      "Oyoq panjasini arteriyasida pulsning yo'qligi",
+      "Oyoq panjasi arteriyasida pulsning aniqlanishi",
+      "Son arteriyasida pulsning yo'qolishi",
+      "Son arteriyasida pulsning saqlanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 280,
+    "question": "Qon aylanishini o'tkir buzilishiga olib keladigan sabablar:",
+    "options": [
+      "Tomirlar trombozi",
+      "Tomirlarda aterosklerotik tangachalarining bo'linishi",
+      "Arteriyalar anevrizmasi",
+      "Tomirlar spazmi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 281,
+    "question": "Tomirlardagi trombni olib tashlash qanday ataladi",
+    "options": [
+      "Tromboektomiya",
+      "Embolektomiya",
+      "Neyroektomiya",
+      "Lobektomiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 282,
+    "question": "Obleteratsiyalovchi endoartrit kasalligida tomirlar funksiyasini tekshirish usullari:",
+    "options": [
+      "Angiografiya,osselografiya",
+      "Angiografiya,tomografiya",
+      "Angiografiya,rentgenografiya",
+      "Angiografiya,flyurografiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 283,
+    "question": "Gangrenada to'qimalarda kuzatiladigan o'zgarishlar:",
+    "options": [
+      "To'qimalar nekrotik o'zgarishi",
+      "To'qimalar yiringlashi",
+      "To'qimalar giperemiyasi",
+      "To'qimalarda trofik o'zgarishlar kuzatilishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 284,
+    "question": "To'qimalarni mahalliy jonsizlanishi nima deb ataladi",
+    "options": [
+      "Nekroz",
+      "Gematoma",
+      "Tromboz",
+      "Flegmona."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 285,
+    "question": "To'qimalarning mahalliy jonsizlanishi sabablari:",
+    "options": [
+      "Mahalliy qon aylanishini to'xtashi",
+      "To'qimalarni bevosita shikastlanishi",
+      "Periferik qon aylanishini buzilishi",
+      "Uglevodlar almashinuvining buzilishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 286,
+    "question": "Spetsifik gangrenaning klinik manzarasining xususiyatlarini hisobga olib, gangrenalar turlari:",
+    "options": [
+      "Aterosklerotik gangrena",
+      "Yiringli gangrena",
+      "Yuvenil yoki spontan gangrena",
+      "Quruq va ho'l gangrena."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 287,
+    "question": "Qon aylanishini buzilishiga olib keladigan sabablar:",
+    "options": [
+      "Operativ",
+      "Konservativ",
+      "Fizioterapevtik",
+      "Davo parxezi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 288,
+    "question": "Qon tomir kasalliklarini qaysi biriga galma-gal oqsoqlanish simptomi xos:",
+    "options": [
+      "Venalarning varikoz kengayishi",
+      "Obleteratsiyalovchi endoartrit",
+      "Obleteratsiyalovchi ateroskleroz",
+      "Revmatoidli artroz."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 289,
+    "question": "Oyoqlarda katta teri osti venalarning bo'rtib chiqishi qaysi kasallikka xos:",
+    "options": [
+      "Obleteratsiyalovchi endoartit",
+      "Obleteratsiyalovchi ateroskleroz",
+      "Yuzaki tromboflebrit",
+      "Venalarning varikoz kengayishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 290,
+    "question": "Obleteratsiyalovchi endoartritda kuzatiladigan belgi:",
+    "options": [
+      "Galma-gal oqsoqlanish",
+      "Oyoqni terisini qizarishi",
+      "Toshmalar toshishi",
+      "Qon tomirlarni teri ostida bo’rtib chiqishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 291,
+    "question": "Obleteratsiyalovchi endoartritning oxirgi bosqichida qanday asorat kuzatiladi",
+    "options": [
+      "Oyoq qon tomirlarining tromboflebiti",
+      "Oyoq shaklining deformatsiyasi",
+      "Bitmaydigan trofik yaralar",
+      "Oyoq gangrenasi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 292,
+    "question": "Venalarni yallig'lanishi va tromblarni hosil bo'lish jarayonining nomi:",
+    "options": [
+      "Tromboflebit",
+      "Flebit",
+      "Osteomielit",
+      "Tromboz."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 293,
+    "question": "Quruq gangrenaga tegishli belgilar:",
+    "options": [
+      "Mumifikatsiya, shish",
+      "Mumifikatsiya,demarkatsiya chizig’ining paydo bo'lishi",
+      "Mumifikatsiya,intoksikatsiya",
+      "Mumifikatsiya,badbo'y suyuqlikli pufaklar."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 294,
+    "question": "Quyidagilarning qaysi biri tromboflebitni davolashda qo'llaniladi:",
+    "options": [
+      "Antibiotiklar,antikoagulyantlar",
+      "Antikoagulyantlar,spazmolitiklar",
+      "Antikoagulyantlar,mazli bog'lamlar",
+      "Antikoagulyantlar, massaj."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 295,
+    "question": "Venalar yallig'lanishini klinik belgilari:",
+    "options": [
+      "Qon ketish",
+      "Flyktuatsiya",
+      "Krepitatsiya",
+      "Tomir bo'ylab do'mboqchalarning qo'lga unnashi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 296,
+    "question": "Obleteratsiyalovchi endoarteriitni keltirib chiqaruvchi omillar:",
+    "options": [
+      "Tamaki chekish",
+      "Velosiped haydash",
+      "Achchiq va sho'r ovqatni ko'p iste'mol qilish",
+      "Ko'p piyoda yurish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 297,
+    "question": "Obleteratsiyalovchi aterosklerozni keltirib chiqaruvchi omillar:",
+    "options": [
+      "Oyoqni tez-tez sovuq olishi",
+      "Yog'li ovqatlarni ko'p miqdorda iste'mol qilish",
+      "Sut mahsulotlarini ko'p miqdorda iste'mol qilish",
+      "Yog' almashinish protsessini buzilishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 298,
+    "question": "Obleteratsiyalovchi endoartritni davolash usuli:",
+    "options": [
+      "Nur bilan davolash",
+      "Operativ usul bilan davolash",
+      "Konservativ usul bilan davolash",
+      "Ximioterapiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 299,
+    "question": "Venalar varikoz kengayishining asosiy mahalliy belgilari:",
+    "options": [
+      "Panja arteriyasida pulsning yo'qolishi",
+      "Son arteriyasida pulsning yo'qolishi",
+      "Oyoqni assemetriyasi",
+      "Boldir sohasida kosmetik nuqson hosil bo'lishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 300,
+    "question": "Delbe-Pertes sinamasi qaysi kassalikni aniqlashda ishlatiladi",
+    "options": [
+      "Obleteratsiyalovchi endoartrit",
+      "Venalarning varikoz kengayishi",
+      "Obleteratsiyalovchi ateroskleroz",
+      "Quruq gangrena."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 301,
+    "question": "Troyanov-Trendelenburg sinamasi qaysi kassalikni aniqlashda qo'llaniladi",
+    "options": [
+      "Obleteratsiyalovchi endoartrit",
+      "Ichak tutilishi",
+      "Obleteratsiyalovchi ateroskleroz",
+      "Venalarning varikoz kengayishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 302,
+    "question": "Chuqur venalar o'tkazuvchanligini aniqlashda ishlatiladigan sinama:",
+    "options": [
+      "Delbe-Pertes sinamasi",
+      "Zimnitskiy sinamasi",
+      "Troyanov-Trendelenburg sinamasi",
+      "Fenolftalin."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 303,
+    "question": "Oyoqdagi venalarning varikoz kengayishini keltirib chiqaruvchi sabablar:",
+    "options": [
+      "Oyoqda ko'p turish",
+      "Oyoq tomirlarini torayishi",
+      "Oyoqning tez-tez sovuq olishi",
+      "Tomirlar yallig'lanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 304,
+    "question": "Flebitlarni davolashda qo'llaniladigan dori vositalari",
+    "options": [
+      "Antibiotik va antigistamin vositalar",
+      "Antibiotiklar va antidepressant vositalar",
+      "Antibiotik va vitaminlar",
+      "Antibiotik va antikoagulyant vositalar."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 305,
+    "question": "Quyidagi simptomlarning qaysi biri “O’tkir qorin og’rig’i” sindromiga tegishli:",
+    "options": [
+      "Pasternatskiy simptomi",
+      "Ortner simptomi",
+      "Aleksandrov simptomi",
+      "Shetkin-Blyumberg simptomi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 306,
+    "question": "Quydagi tekshiruv usullarini qaysi biri qorin bo’shlig’i organlarini tekshirishda qo’llanilmaydi",
+    "options": [
+      "Gastroskopiya",
+      "Duodenoskopiya",
+      "Laporoskopiya",
+      "Sistoskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 307,
+    "question": "Sitkovskiy simptomi qaysi kasallika xos:",
+    "options": [
+      "O’tkir xoletsistit",
+      "O’tkir pankreatit",
+      "O’tkir appenditsit",
+      "O’tkir parotid."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 308,
+    "question": "Quydagi asboblarini qaysi biri laparotomiyada ishlatilmaydi",
+    "options": [
+      "Raspator",
+      "Ichak ko’zgusi",
+      "Ichak qisqichi",
+      "Troakar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 309,
+    "question": "O’tkir pankreatit diagnozini aniqlash uchun qaysi tekshiruv qo’llaniladi",
+    "options": [
+      "Gastroskopiya",
+      "laparoskopiya",
+      "Xoletsistografiya",
+      "Duodenoskopiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 310,
+    "question": "O’tkir ichak tutilishida og’riqning xarakteri:",
+    "options": [
+      "Simillab og’rishi",
+      "Sanchib   og’rishi",
+      "Tutib-tutib og’rishi",
+      "Xanjarsimon og’rishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 311,
+    "question": "O’tkir ichak tutilishiga tegishli bo’lmagan simptomlarini ko’rsating:",
+    "options": [
+      "Qorindagi og’riq,qusish",
+      "Qorindagi og’riq, ko’ngil aynishi",
+      "Qorindagi og’riq, najas va elni kelmasligi",
+      "Qorindagi og’riq, oyoqdagi og’riq."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 312,
+    "question": "O’tkir appenditsitda ko’rsatiladigan birinchi yordam:",
+    "options": [
+      "Rejali operatsiyaga tayyorlash",
+      "Analgetiklarni qo’llash",
+      "Chalg’ituvchi terapiya qo’llash",
+      "Shoshilinch xirurgiya markaziga olib borish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 313,
+    "question": "Toshli xoletsistitning diagnostikasida o’tkaziladigan asosiy tekshiruv usullari:",
+    "options": [
+      "UZD, xoletsistogrofiya",
+      "UZD, sistogrofiya",
+      "UZD, endoskopiya",
+      "UZD, kompyuterli tomografiya."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 314,
+    "question": "Me’da va o’n ikki barmoq ichak yara kasalligida uchraydigan asoratlar:",
+    "options": [
+      "Perforatsiya, erroziv gastrit, penetratsiya",
+      "Perforatsiya, jigar osti absessi, rak",
+      "Perforatsiya, maliginizatsiya, qon keish, penitratsiya, pilorostenoz",
+      "Perforatsiya, maliginizatsiya,erraziv gastrit, rak."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 315,
+    "question": "Fimoz uchun harakterli simptomlarni ko’rsating.",
+    "options": [
+      "Siydik ajralishini qiyinlashishi",
+      "Siydikda qon bo’lishi",
+      "Siydikda yiring bo’lishi",
+      "Tana haroratining ko’tarilishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 316,
+    "question": "Buyrak tosh kasalligining asosiy belgisi qanday",
+    "options": [
+      "To’satdan bel sohasida sanchuvchu og’riq va siydikda qon paydo bo’lishi",
+      "Belda simillovchi og’riqlar paydo bo’lishi",
+      "Siydikda oqsilning paydo bo’lishi",
+      "Qon bosimining oshishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 317,
+    "question": "O’tkir appendetsitda qaysi belgi kuzatilmaydi",
+    "options": [
+      "Shchyotkin-Blyumberg belgisi",
+      "Sitkovskiy belgisi",
+      "Ortner belgisi",
+      "Rovzing belgisi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 318,
+    "question": "O’tkir siydik tutilishida birinchi yordam:",
+    "options": [
+      "Qovuqni katetrlash",
+      "Tozalovchi klizma qilish",
+      "Qovuq sohasiga muzli halta qo’yish",
+      "Antibiotiklar yuborish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 319,
+    "question": "Fimoz uchun harakterli simptomni ko’rsating.",
+    "options": [
+      "Siydik ajralishining qiyinlashishi",
+      "Siydikda qon bo’lishi",
+      "Siydikda yiring bo’lishi",
+      "Tana haroratining ko’tarilishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 320,
+    "question": "Agar qorin sohasining chap yon boshini qo’l bilan bosilganda o’ng yon boshida og’riq kuchaysa bu qaysi belgi bo’ladi",
+    "options": [
+      "Ortner belgisi",
+      "Sitkovskiy belgisi",
+      "Kexyer belgisi",
+      "Rovzing belgisi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 321,
+    "question": "O’tkir xoletsistitda shoshilinch operatsiyaga ko’rsatma:",
+    "options": [
+      "2-3 kun davomida o’tkazilgan konservativ davolashning natijasizligi",
+      "Davolashning 2 soat davomida natijasizligi",
+      "O’tkir xoletsistit sarg’ayish asorati bilan o’tsa",
+      "Diffuz yiringli peritonit mavjud bo’lsa."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 322,
+    "question": "Meda yarasidan qon ketganda qaysi konservativ usul ko’proq foyda beradi",
+    "options": [
+      "Infuzion vositalarini quyish",
+      "Kalsiy xlor va vikasollarni vena orqali yuborish",
+      "Aminokapron kislotasini ichish",
+      "Endoskop orqali qonayotgan tomirni koagulyatsiya qilish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 323,
+    "question": "Peritonit operatsiyasidan so’ng bemorlarga antibiotiklarni yuborishdagi ratsional yo’l qaysi",
+    "options": [
+      "Vena ichiga yuborish",
+      "Arteriya ichiga yuborish",
+      "Mushaklar ichiga yuborish",
+      "Aorta ichiga yuborish."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 324,
+    "question": "Ichak tutilishining qaysi turi konservativ usul bilan davolanadi",
+    "options": [
+      "Strangulyatsion ichak tutilishi",
+      "Zaharlanish belgilari bilan o’tuvchi mehanik ichak tutilishi",
+      "Dinamik ichak tutilishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 325,
+    "question": "O’ng yonbosh sohasida sanchiqli og’riq bo’lishi qaysi kasallikda kuzatiladi",
+    "options": [
+      "O’tkir xoletsistitda",
+      "O’tkir pankreatitda",
+      "Ichak tutilishida",
+      "O’tkir appendetsitda."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 326,
+    "question": "Bemorni o’ng yonbosh sohasida kuchli og’riq paydo bo’lsa siz nima qilasiz",
+    "options": [
+      "Issiq grelka qo’yamiz",
+      "Analgin tabletkasini beramiz",
+      "Spazmolitik dorilar beramiz",
+      "“Tez yordam” mashinasini chaqiramiz."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 327,
+    "question": "Sarkoma qaysi to’qimadan rivojlanmayadi",
+    "options": [
+      "Yetilmagan biriktiruvchi to’qimadan ’",
+      "Biriktiruvchi to’qimadan’",
+      "Yetilgan va etilmagan biriktiruvchi to’qimidan",
+      "Epitilyal to’qimadan’."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 328,
+    "question": "Gastrostomiya bu-",
+    "options": [
+      "Oshqazonning bir qismini rezeksiya qilib olib tashlash",
+      "Oshqazon bo’shlig’iga oziqlantirish uchun sun’iy teshik yaratish",
+      "Oshqazonni yuvish maqsadida maxsus zond kiritish",
+      "Oshqazonni bir qismini endaskop usulda olib tashlash"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 329,
+    "question": "Palliativ operatsiya to’g’ri ko’rsatilgan qatorni belgilang",
+    "options": [
+      "Segmastoma chiqarish",
+      "Chuvalchangsimon o’simtani olib tashlash",
+      "O’t pufagini olib tashlash",
+      "Kesar kesish operatsiya"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 330,
+    "question": "Churralarda nechta komponent mavjud",
+    "options": [
+      "3ta",
+      "2ta",
+      "4ta",
+      "5ta"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 331,
+    "question": "Endoskopiyaning manosi nima",
+    "options": [
+      "Ichkaridan trekshirish diagnostika usuli",
+      "tashqaridan tekshirish diagnostik usuli",
+      "bronxlarni tekshirish diagnostik usuli",
+      "Qon tomirlarni tekshirish usuli"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 332,
+    "question": "Sitkovskiy simptomi qaysi kasallika xos:",
+    "options": [
+      "O’tkir xoletsistit",
+      "O’tkir pankreatit",
+      "O’tkir appenditsit",
+      "O’tkir parotid."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 333,
+    "question": "Buyrak toshlari ko‘pincha nimadan tashkil topadi",
+    "options": [
+      "Glyukozadan",
+      "Oqsildan",
+      "Tuz kristallaridan",
+      "Yog‘dan"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 334,
+    "question": "Piyelonefritda qaysi tekshiruv eng muhim",
+    "options": [
+      "EKG",
+      "Rentgen ko‘krak qafasi",
+      "Siydik tahlili",
+      "EEG"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 335,
+    "question": "Buyrak kasalliklarida teri qichishishi nimadan",
+    "options": [
+      "Allergiya",
+      "Toksinlar to‘planishi",
+      "Vitamin yetishmovchiligi",
+      "Suvsizlanish"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 336,
+    "question": "Nefrologik bemorda suyuqlik balansini hisoblash nimani o‘z ichiga oladi",
+    "options": [
+      "Faqat ichilgan suyuqlik",
+      "Faqat siydik",
+      "Kirgan va chiqqan suyuqlik farqi",
+      "Ovqat miqdori"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 337,
+    "question": "Buyrak kasalligida ko‘z osti shishlari qachon yaqqolroq bo‘ladi",
+    "options": [
+      "Kunduz kuni",
+      "Jismoniy zo‘riqishda",
+      "Ertalab",
+      "Kechqurun"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 338,
+    "question": "Buyrak tosh kasalligida siydik yo‘llari infeksiyasi nimaga olib keladi",
+    "options": [
+      "Tosh erishiga",
+      "Og‘riq yo‘qolishiga",
+      "Piyelonefrit rivojlanishiga",
+      "Siydik ko‘payishiga"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 339,
+    "question": "Surunkali xoletsitstit xurujida birinchi yordam ko’rsatish:",
+    "options": [
+      "Muzli xalta, spozmolitiklar, o’t haydovchi prepapatlar qo’llash",
+      "Muzli xalta, spozmolitiklar, me’dani yuvish",
+      "Grelka qo’llash, spozmolitiklar, me’dani yuvish",
+      "Grelka qo’llash, spazmalitiklar, o’t haydovchi prepapatlar qo’llash."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 340,
+    "question": "Churra xaltasiga ko’proq qaysi organlar tushadi",
+    "options": [
+      "Ingichka ichak, yo’g’on ichak",
+      "Ingichka ichak, jigar",
+      "Ingichka ichak, charvi",
+      "Ingichka ichak, me’da."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 341,
+    "question": "Ezilgan churrada I-yordam ko’rsatish:",
+    "options": [
+      "Chalg’ituvchi terapiya, spazmalitiklar",
+      "Chalg’ituvchi terapiya, analgetiklar",
+      "Chalg’ituvchi terapiya, rejali operatsiya",
+      "Chalg’ituvchi terapiyasiz shoshilinch operatsiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 342,
+    "question": "Me’da yara perforatsiyasida jarroh taktikasi:",
+    "options": [
+      "Gastrostomiya operatsiyasini qo’llash",
+      "Konservativ usulda davolash",
+      "Yorilgan me’dani choklash",
+      "Gastroektomiya operatsiyasini o’tkazish."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 343,
+    "question": "Bemorda “kofe quyuqasisimon” qusish va najas qorayishi kuzatilshi qaysi kasallikka  xos",
+    "options": [
+      "Gemorragik gastrit",
+      "Me’da o’smasining chirishi",
+      "Me’da yarasidan qon ketishi",
+      "Ichakdan qon ketishi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 344,
+    "question": "Qorin bo’shlig’i organlarining destruktiv kasalliklari",
+    "options": [
+      "O’tkir appenditsit, piloraspazm",
+      "O’tkir xoletsistit, me’da yara kasalligi",
+      "Ichak tutilishi, churralar",
+      "Me’da va 12 barmoq ichak yara kasalligi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 345,
+    "question": "Qorin bo’shlig’i organlarining funksional kasalliklari",
+    "options": [
+      "O’tkir appenditsit, o’tkir xoletsistit",
+      "Ichak tutilishi, churralar",
+      "Me’da va 12 barmoq ichak yara kasalligi",
+      "Piloraspazm, pilorostenoz."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 346,
+    "question": "Qorin bo’shlig’i organlarining yallig’lanish kasalliklari",
+    "options": [
+      "Me’da va 12 barmoq ichak yara kasalligi",
+      "O’tkir appenditsit, piloraspazm",
+      "O’tkir xoletsistit, me’da yara kasalligi",
+      "O’tkir xoletsistit, o’tkir pankreatit."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 347,
+    "question": "O’tkir appenditsitda qanday davo usuli qo’llaniladi",
+    "options": [
+      "Spazmalitik dorilar qo’llash",
+      "Og’riq qoldiruvchi dorilar qo’llash",
+      "Shoshilinch operatsiya qilish",
+      "Bemorni rejali operatsiyaga tayyorlash."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 348,
+    "question": "O’tkir appenditsit nima",
+    "options": [
+      "Ko’richakning o’tkir  yallig’lanishi",
+      "Ingichka ichakning yorilishi va deformatsiyasi",
+      "Chuvalchangsimon o’simtaning o’tkir yallig’lanishi",
+      "Chuvalchangsimon o’simtaning perforatsiyasi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 349,
+    "question": "Qaysi a’zodan qon ketganda bemor qusishi “kofesimon”bo’ladi",
+    "options": [
+      "O’pka kasalligida",
+      "Qizilo’ngach kasalligida",
+      "Me’da yarasida",
+      "Ichak tutilishida."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 350,
+    "question": "Najasning qora tusda bo’lishi qaysi paytda ko’proq uchraydi",
+    "options": [
+      "Me’da va 12 barmoq ichak yarasidan qon ketganda",
+      "Yarali kolitda",
+      "Ichak tutilishida",
+      "Qizilo’ngach rakida."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 351,
+    "question": "Me’da va 12 barmoq ichakdan qon ketishning aniqlash usullari qanday",
+    "options": [
+      "Me’daga zond kiritish",
+      "Gastrofibroskopiya qilish",
+      "Rentgenoskopiya qilish",
+      "Rektoromonoskopiya qilish."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 352,
+    "question": "Ichak tutilishida qaysi belgi uchramaydi",
+    "options": [
+      "Ko’ngil aynishi va qusish",
+      "Najas va yel kelmasligi",
+      "Qorinni burab-burab og’rishi, qusish",
+      "Qon qusish, najas va yel kelishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 353,
+    "question": "Bemorning rangi oqargan, madorsizlangan, orqa chiqaruv teshigi tugunchalar bo’lib,ich kelgandan keyin pushti rangli qon oqishidan shikoyat qilmoqda.Bu  belgilar qaysi kasallikda uchraydi",
+    "options": [
+      "To’g’ri ichak polipi",
+      "Orqa chiqaruv teshigi yoriqlari",
+      "Bavosil",
+      "Paraproktit."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 354,
+    "question": "O’n ikki barmoq ichak shilliq pardasini endoskopik ko’zdan kechirish nima deb ataladi",
+    "options": [
+      "Sistoskopiya",
+      "Ezofagoskopiya",
+      "Gastroskopiya",
+      "Duodenoskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 355,
+    "question": "Peritonit nima",
+    "options": [
+      "Qorin pardasining yallig’lanishi",
+      "Plervra pardalarining yallig’lanishi",
+      "Ichaklar yallig’lanishi",
+      "Parietal qorin pardalarining yallig’lanishi."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 356,
+    "question": "Quyidagilarning qaysi biri mexanik ichak tutilishiga kiradi",
+    "options": [
+      "Paralitik",
+      "Spastik",
+      "Obturatsion",
+      "Dinamik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 357,
+    "question": "Qizilo’ngach,  me’da ,o’n ikki barmoq ichaklarni endoskopik tekshirish nima deb ataladi",
+    "options": [
+      "Xromopiyelosistoskopik tekshiruv",
+      "Ezofagogasrtoduodenofibroskopiya",
+      "Gastrofibroduodenoskopiya",
+      "Kolonofibroduodenoskopiya."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 358,
+    "question": "Qisilgan churra o’z-o’zidan joylashganda qanday taktika qo’llaysiz",
+    "options": [
+      "Bemorni uyiga jo’natib, keyin rejali ravishda operatsiya qilish",
+      "Shoshilinch operatsiya",
+      "Shoshilinch laparotomiya",
+      "Operatsiya qilmasdan jarrohlik bo’limida bemorni nazorat qilish lozim."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 359,
+    "question": ".O’tkir appenditsitda qorinning holati:",
+    "options": [
+      "Qorinning shishib ketishi",
+      "Qorinning assimetriyasi",
+      "O’ng yonbosh mushaklarining tarangligi",
+      "Qorinning hamma sohasida mushaklarning tarangligi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 360,
+    "question": "Appendikulyar infiltrat nimadan iborat",
+    "options": [
+      "Suyuqlik",
+      "Yiring",
+      "Zich yallig’langan infiltrat",
+      "Ekssudat."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 361,
+    "question": ".O’tkir appenditsit asoratiga qaysi bir asorat xarakterli emas",
+    "options": [
+      "Appendikulyar infiltrat",
+      "Sigmasimon ichakning buralishi",
+      "Periappendikulyar absess",
+      "Chanoq bo’shlig’idagi nazlalar."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 362,
+    "question": "Qaysi belgi o’tkir appenditsitga xarakterli emas",
+    "options": [
+      "Rovzing belgisi",
+      "Ortner belgisi",
+      "Voskrisenskiy belgisi",
+      "Sitkovskiy belgisi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 363,
+    "question": "Qaysi churralar operatsiyasiz davolanadi.",
+    "options": [
+      "Chov-yorg’oq churrasi",
+      "Bolalardagi kindik churrasi",
+      "Operatsiyadan keyingi churra",
+      "Diafragma churrasi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 364,
+    "question": "To’g’ri  ichak shilliq pardasini ko’zdan kechirish nima deb ataladi? =",
+    "options": [
+      "Sistoskopiya",
+      "Ezofagoskopiya",
+      "Gastroskopiya",
+      "Rektoskopiya."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 365,
+    "question": "Gastrostoma qachon quyiladi",
+    "options": [
+      "Me’da  va o’n ikki barmoqli yara kasalligida",
+      "Qizilo’ngach kuyishi va rakida",
+      "Operatsiyadan keyingi churra",
+      "Sigmasimon ichakning buralishi"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 366,
+    "question": "Quyidagilarning qaysi biri dinamik ichak tutilishiga kirmaydi",
+    "options": [
+      "Paralitik",
+      "Spastik",
+      "Obturatsion",
+      "Dinamik"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 367,
+    "question": "Churra tarkibiga nima kiradi",
+    "options": [
+      "Ingichka ichak, yo’g’on ichak, churra darvozasi",
+      "Ingichka ichak, jigar, churra ichidagi a’zo",
+      "Churra xaltasi, churra ichidagi a’zo, churra darvozasi",
+      "Ingichka ichak, me’da, churra ichidagi a’zo"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 368,
+    "question": ". Miokard infarktida shoshilinch yordam nimadan boshlanishi kerak.",
+    "options": [
+      ". Gormonal terapiya",
+      ". Qon chiqarish",
+      ". Antibakterial terapiya",
+      ". Og”riq qoldirish."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 369,
+    "question": ". O’tkir zaxarlanishda shoshilinch yordam korsatishga qaysilar kiradi.",
+    "options": [
+      ".Zudlik bilan zaxarli moddani organizmdan chiqarib tashlash",
+      ".O’rganizmni faol usulda detoksikatsiya qilish",
+      ".Maxsus antidotli davoni qo’llash simptomatik davolash",
+      ". Yuqoridagilarni barchasi to’g’ri."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 370,
+    "question": ". Miokard infarktning sabablariga kirmaydi …",
+    "options": [
+      ".Ateroskleroz",
+      ".Tromboz va  e’mboliya",
+      ".Yurak toj arterialarning yorilishi",
+      ". Yurak mushaklarining betartib qisqarishi."
+    ],
+    "correct": 3
+  },
+  {
+    "id": 371,
+    "question": ". Ovqatdan zaxarlanganda tez yordam choralariga kirmaydi",
+    "options": [
+      ".Me’da yuviladi",
+      ".Tozalovchi xuqna qilinadi",
+      ". Botulizmga qarshi zardob yuboriladi",
+      ".Natriy sulfat,Karlovi-vari,lirtin tuzlari ichishga beriladi."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 372,
+    "question": ". Jarohat atrofidagi o’lgan to’qimalarni kesib olib tashlash usuli antiseptikaning qaysi turiga kiradi",
+    "options": [
+      ". Mexanik",
+      ".Fizik",
+      ".Kimyoviy",
+      ".Biologik."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 373,
+    "question": ". Maxsus zardoblar, vaksina va antibiotiklarni qo’llash antiseptikaning qaysi usuliga kiradi",
+    "options": [
+      ". Biologiк",
+      ".Kimyoviy",
+      ".Mexanik",
+      ".Termik."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 374,
+    "question": "Komatoz holatda og‘iz va burun atrofini nima bilan tozalash kerak",
+    "options": [
+      "Steril paxta yoki doka bilan",
+      "Quruq sochiq bilan",
+      "Qog‘oz bilan",
+      "Antiseptik suyuqlik bilan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 375,
+    "question": "Komatoz holatda bemorni doimiy kuzatish nima uchun kerak",
+    "options": [
+      "Hayotiy funksiyalarni baholash uchun",
+      "Ovqatlanishini nazorat qilish uchun",
+      "Qon olish uchun",
+      "Yotish holatini o‘zgartirish uchun"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 376,
+    "question": "Komatoz holat asoratlarining oldini olish uchun nima qilinadi",
+    "options": [
+      "Nafas yo‘li ochiq tutish",
+      "Qon bosimini pasaytirish",
+      "Dori dozasini kamaytirish",
+      "Bemorni o‘tirg‘izish"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 377,
+    "question": "Komatoz bemor hushiga kelsa birinchi navbatda nima tekshiriladi",
+    "options": [
+      "Hayotiy belgilar",
+      "Qon bosimi",
+      "Yurak urishi",
+      "Harorati"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 378,
+    "question": ". Me’dadan qon ketish nima",
+    "options": [
+      "Me’da yoki o‘n ikki barmoqli ichak tomirlaridan qon chiqishi",
+      "Qonning burundan chiqishi",
+      "Ichak tutilishi",
+      "Nafas yo‘lidan qon chiqishi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 379,
+    "question": ".Reanimatsiya bo’limida nafas funksiyasini nazorat qilish uchun qaysi usuli qo’llaniladi;",
+    "options": [
+      "Tomografiya",
+      "Kardiomanitor",
+      "Rentgenografiya",
+      "Ultra tovush tekshiruvi."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 380,
+    "question": ".Yurakni ochiq massaj qilishga ko’rsatmalar;",
+    "options": [
+      ". Bronxial astma xurujida, nafas olishning qiyinlashuvi",
+      ". Stenokardiya  xurujida, entikish, nafas olishning qiyinlashuvi",
+      ". Operatsiya jarayonida mustaqil yurak urishni to’xtashi, nafas olishning",
+      ". Operatsiya jarayonida mustaqil yurak urishi , nafas olishning to’xtashi,"
+    ],
+    "correct": 2
+  }
+]
